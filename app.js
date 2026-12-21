@@ -6,7 +6,7 @@ const T = {
     verdict: 'Verdict', district: 'District', size: 'Size', maxPrice: 'Max price', sort: 'Sort by',
     calc: 'Profit calculator', rent: 'Monthly rent (₮)', reno: 'Renovation cost (₮)',
     calcNote: 'Profit = rent × 0.9 − ₮100,000 for vacancy and fees. Homes that are new or already renovated skip the renovation cost.',
-    profit: 'Profit / month', payback: 'Payback', map: 'Map', listing: 'Listing', photo: 'Photo',
+    profit: 'Profit / month', payback: 'Payback', map: 'Map', listing: 'Listing', photo: 'Tap to see photo',
     updated: d => `From unegui.mn · updated ${d} · checked every evening at 7 PM`,
     empty: 'No homes match these filters.',
     foot: 'Rent and renovation are estimates, not quotes. Map links point to the area, not the exact door. Check the papers and the building before you buy.',
@@ -22,7 +22,7 @@ const T = {
     verdict: 'Дүгнэлт', district: 'Дүүрэг', size: 'Талбай', maxPrice: 'Дээд үнэ', sort: 'Эрэмбэлэх',
     calc: 'Ашгийн тооцоолуур', rent: 'Сарын түрээс (₮)', reno: 'Засварын зардал (₮)',
     calcNote: 'Ашиг = түрээс × 0.9 − 100,000₮ (сул зогсолт, төлбөр). Шинэ эсвэл засвартай байранд засварын зардал тооцохгүй.',
-    profit: 'Сарын ашиг', payback: 'Нөхөгдөх', map: 'Газрын зураг', listing: 'Зар', photo: 'Зураг',
+    profit: 'Сарын ашиг', payback: 'Нөхөгдөх', map: 'Газрын зураг', listing: 'Зар', photo: 'Зураг харах',
     updated: d => `unegui.mn · ${d}-нд шинэчилсэн · орой бүр 19:00 цагт шалгана`,
     empty: 'Шүүлтүүрт тохирох байр алга.',
     foot: 'Түрээс ба засварын зардал таамаг. Газрын зураг байршлыг ойролцоогоор заана. Худалдан авахаас өмнө бичиг баримт, барилгыг шалгаарай.',
@@ -67,9 +67,14 @@ function cardHtml(l, t) {
   const d = DISTRICTS[l.district]?.[state.lang] ?? '';
   const size = l.size ? `${l.size} m²` : t.unknownSize;
   const ppm = isFinite(c.ppm) ? (state.lang === 'mn' ? `м² ${money(c.ppm / 1e6)}` : `${money(c.ppm / 1e6)} / m²`) : '';
-  const img = l.photo ? `<img src="${esc(l.photo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '';
+  // unegui.mn sends a small logo instead of the photo when it is shown on another site,
+  // so drop any image that comes back logo-sized and let the box link to the real photo.
+  const img = l.photo ? `<img src="${esc(l.photo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth<300)this.remove()" onerror="this.remove()">` : '';
+  const photo = l.photo
+    ? `<a class="photo" href="${esc(l.photo)}" target="_blank" rel="noopener noreferrer"><span>📷 ${esc(t.photo)}</span>${img}</a>`
+    : `<div class="photo"></div>`;
   return `<article class="card">
-  <div class="photo">${esc(t.photo)}${img}</div>
+  ${photo}
   <div class="body">
     <div class="row"><span class="badge ${l.verdict}">${esc(t[l.verdict])}</span><span class="small muted">${esc(ppm)}</span></div>
     <div class="price">${esc(money(l.price / 1e6))}</div>
