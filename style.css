@@ -37,6 +37,9 @@ button, select, input { font: inherit; color: inherit; }
 .seg { display: flex; padding: 4px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); }
 .seg button { min-width: 52px; min-height: 40px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-weight: 600; cursor: pointer; transition: background .25s, color .25s; }
 .seg button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+.rooms-seg { flex: 0 1 auto; border-radius: 16px; background: var(--bg); }
+.rooms-seg button { min-height: 44px; padding: 0 14px; border-radius: 12px; white-space: nowrap; }
+.rooms { display: inline-block; padding: 2px 8px; margin-right: 4px; border-radius: 999px; background: var(--slot); color: var(--text); font-size: 12px; font-weight: 600; }
 
 .hero { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between; }
 .hero-text { flex: 1 1 520px; min-width: 0; }

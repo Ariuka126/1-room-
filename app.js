@@ -2,12 +2,13 @@
 const T = {
   en: {
     brand: 'UB Homes', live: 'Checked every night · 7 PM',
-    h1a: 'Find the next', h1b: '1‑room win.',
-    sub: 'Every 1-room home for sale on Unegui, scored for buying, renovating and renting out. Tap Details on any card for the full story.',
+    h1a: 'Find the next', h1b: 'rental win.',
+    sub: 'Every 1-room and 2-room home for sale on Unegui, scored for buying, renovating and renting out. Tap Details on any card for the full story.',
     statHomes: 'homes found', statCheck: 'worth a visit', statBest: 'best payback',
     district: 'District', size: 'Size', maxPrice: 'Max price', sort: 'Sort',
-    calc: 'Profit calculator', rent: 'Monthly rent', reno: 'Renovation',
-    calcNote: 'Profit = rent × 0.9 − ₮100,000 for empty months and fees. Chingeltei rents ₮300,000 more. Homes that are new or already renovated skip the renovation cost.',
+    calc: 'Profit calculator', rent: '1-room rent / month', rent2: '2-room rent / month', reno: '1-room renovation',
+    rooms: 'Rooms', anyRooms: 'All homes', r1: '1 room', r2: '2 rooms', roomsBadge: n => `${n} room${n > 1 ? 's' : ''}`,
+    calcNote: 'Profit = rent × 0.9 − ₮100,000 for empty months and fees. Chingeltei rents ₮300,000 more. A 2-room renovation costs a third more than a 1-room. Homes that are new or already renovated skip the renovation cost.',
     profit: 'Profit / month', payback: 'Payback', ppm: 'Price per m²', map: 'Map', details: 'Details',
     seePhoto: 'See photo', photo: 'Tap to see photo', openListing: 'Open listing', close: 'Close',
     updated: d => `From unegui.mn · updated ${d}`,
@@ -21,12 +22,13 @@ const T = {
   },
   mn: {
     brand: 'UB Байр', live: 'Орой бүр 19:00 цагт шалгана',
-    h1a: 'Дараагийн ашигтай', h1b: '1 өрөө.',
-    sub: 'Unegui дээр зарагдаж буй 1 өрөө байруудыг худалдан авах, засах, түрээслэх талаас нь үнэлэв. Дэлгэрэнгүйг үзэхийн тулд картын товчийг дарна уу.',
+    h1a: 'Дараагийн ашигтай', h1b: 'байр.',
+    sub: 'Unegui дээр зарагдаж буй 1 ба 2 өрөө байруудыг худалдан авах, засах, түрээслэх талаас нь үнэлэв. Дэлгэрэнгүйг үзэхийн тулд картын товчийг дарна уу.',
     statHomes: 'байр олдсон', statCheck: 'үзэх нь зүйтэй', statBest: 'хамгийн хурдан нөхөгдөх',
     district: 'Дүүрэг', size: 'Талбай', maxPrice: 'Дээд үнэ', sort: 'Эрэмбэ',
-    calc: 'Ашгийн тооцоолуур', rent: 'Сарын түрээс', reno: 'Засвар',
-    calcNote: 'Ашиг = түрээс × 0.9 − 100,000₮ (сул сар, төлбөр). Чингэлтэйд түрээс 300,000₮ илүү. Шинэ эсвэл засвартай байранд засварын зардал тооцохгүй.',
+    calc: 'Ашгийн тооцоолуур', rent: '1 өрөөний сарын түрээс', rent2: '2 өрөөний сарын түрээс', reno: '1 өрөөний засвар',
+    rooms: 'Өрөө', anyRooms: 'Бүх байр', r1: '1 өрөө', r2: '2 өрөө', roomsBadge: n => `${n} өрөө`,
+    calcNote: 'Ашиг = түрээс × 0.9 − 100,000₮ (сул сар, төлбөр). Чингэлтэйд түрээс 300,000₮ илүү. 2 өрөөний засвар 1 өрөөнийхөөс гуравны нэгээр илүү. Шинэ эсвэл засвартай байранд засварын зардал тооцохгүй.',
     profit: 'Сарын ашиг', payback: 'Нөхөгдөх', ppm: 'м² үнэ', map: 'Газрын зураг', details: 'Дэлгэрэнгүй',
     seePhoto: 'Зураг харах', photo: 'Зураг харах', openListing: 'Зар нээх', close: 'Хаах',
     updated: d => `unegui.mn · ${d}-нд шинэчилсэн`,
@@ -56,8 +58,8 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 const state = {
   lang: store.get('lang', 'en'), theme: store.get('theme', 'dark'),
-  verdict: 'all', dist: 'all', minSize: 0, maxPrice: null, sort: 'payback',
-  rent: 1300000, reno: 15000000, open: null
+  verdict: 'all', rooms: 'all', dist: 'all', minSize: 0, maxPrice: null, sort: 'payback',
+  rent: 1300000, rent2: 1800000, reno: 15000000, open: null
 };
 let data = { updated: '', listings: [] };
 
@@ -67,9 +69,10 @@ const money = m => state.lang === 'mn' ? `${round(m, 1)} сая ₮` : `₮${rou
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 function compute(l) {
-  const rent = state.rent + (l.district === 'ch' ? CHINGELTEI_EXTRA : 0);
+  const two = l.rooms === 2;
+  const rent = (two ? state.rent2 : state.rent) + (l.district === 'ch' ? CHINGELTEI_EXTRA : 0);
   const profit = rent * 0.9 - 100000;
-  const cost = l.price + (l.needsRenovation ? state.reno : 0);
+  const cost = l.price + (l.needsRenovation ? state.reno * (two ? 4 / 3 : 1) : 0);
   return { profit, payback: profit > 0 ? cost / (profit * 12) : Infinity, ppm: l.size ? l.price / l.size : Infinity };
 }
 
@@ -104,7 +107,7 @@ function cardHtml(l, t, i) {
   ${photo}
   <div class="body">
     <div class="row"><span class="price display">${esc(x.price)}</span><span class="small muted">${esc(x.ppm)}</span></div>
-    <div class="meta"><strong>${esc(x.size)}</strong> · ${esc(x.district)}${l.area ? ` <span class="muted">· ${esc(l.area)}</span>` : ''}</div>
+    <div class="meta"><span class="rooms">${esc(t.roomsBadge(l.rooms || 1))}</span> <strong>${esc(x.size)}</strong> · ${esc(x.district)}${l.area ? ` <span class="muted">· ${esc(l.area)}</span>` : ''}</div>
     <div class="meter">
       <div class="row"><span>${esc(t.payback)}</span><strong>${esc(x.payback)}</strong></div>
       <div class="track"><div class="fill ${esc(l.verdict)}" style="width:${x.bar}%"></div></div>
@@ -152,10 +155,13 @@ function renderControls() {
   $('tabs').querySelectorAll('button').forEach(b => b.remove());
   $('tabs').insertAdjacentHTML('beforeend', VERDICTS.map(v =>
     `<button type="button" data-verdict="${v}" aria-pressed="${state.verdict === v}">${esc(t[v])}</button>`).join(''));
+  $('rooms').innerHTML = [['all', t.anyRooms], ['1', t.r1], ['2', t.r2]].map(([v, label]) =>
+    `<button type="button" data-rooms="${v}" aria-pressed="${state.rooms === v}">${esc(label)}</button>`).join('');
+  $('rooms').setAttribute('aria-label', t.rooms);
   $('mark').style.transform = `translateX(${VERDICTS.indexOf(state.verdict) * 100}%)`;
   const used = [...new Set(data.listings.map(l => l.district))].filter(k => DISTRICTS[k]);
   fillSelect($('f-dist'), [{ v: 'all', label: t.allD }, ...used.map(k => ({ v: k, label: DISTRICTS[k][state.lang] }))], state.dist);
-  fillSelect($('f-size'), [{ v: 0, label: t.any }, { v: 28, label: '28+ m²' }, { v: 30, label: '30+ m²' }, { v: 35, label: '35+ m²' }, { v: 40, label: '40+ m²' }], state.minSize);
+  fillSelect($('f-size'), [{ v: 0, label: t.any }, { v: 28, label: '28+ m²' }, { v: 30, label: '30+ m²' }, { v: 35, label: '35+ m²' }, { v: 40, label: '40+ m²' }, { v: 50, label: '50+ m²' }], state.minSize);
   fillSelect($('f-sort'), [{ v: 'payback', label: t.sPay }, { v: 'price', label: t.sPrice }, { v: 'ppm', label: t.sPpm }], state.sort);
   $('updated').textContent = data.updated ? t.updated(data.updated) : '';
   renderCalc();
@@ -164,12 +170,14 @@ function renderControls() {
 function renderCalc() {
   $('rent-label').textContent = money(state.rent / 1e6);
   $('reno-label').textContent = money(state.reno / 1e6);
+  $('rent2-label').textContent = money(state.rent2 / 1e6);
   $('max-label').textContent = money(state.maxPrice);
 }
 
 function filtered() {
   const list = data.listings.filter(l =>
     (state.verdict === 'all' || l.verdict === state.verdict) &&
+    (state.rooms === 'all' || String(l.rooms || 1) === state.rooms) &&
     (state.dist === 'all' || l.district === state.dist) &&
     (state.minSize === 0 || (l.size ?? 0) >= state.minSize) &&
     l.price <= state.maxPrice * 1e6);
@@ -241,6 +249,8 @@ function bind() {
   $('f-sort').addEventListener('change', e => { state.sort = e.target.value; renderCards(); });
   $('f-max').addEventListener('input', e => { state.maxPrice = Number(e.target.value); renderCards(); });
   $('c-rent').addEventListener('input', e => { state.rent = Number(e.target.value) || 0; updateNumbers(); });
+  $('c-rent2').addEventListener('input', e => { state.rent2 = Number(e.target.value) || 0; updateNumbers(); });
+  $('rooms').addEventListener('click', e => { const b = e.target.closest('[data-rooms]'); if (b) { state.rooms = b.dataset.rooms; renderControls(); renderCards(); } });
   $('c-reno').addEventListener('input', e => { state.reno = Number(e.target.value) || 0; updateNumbers(); });
   $('grid').addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openSheet(b.dataset.open); });
   const sheet = $('sheet');

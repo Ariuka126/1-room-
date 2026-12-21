@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ulaanbaatar 1-room homes</title>
+<title>Ulaanbaatar 1- and 2-room homes</title>
 <meta name="description" content="One-room homes for sale in Ulaanbaatar, scored for buying, renovating and renting out.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@
 
   <section class="hero">
     <div class="hero-text">
-      <h1 class="display"><span data-t="h1a">Find the next</span> <em data-t="h1b">1‑room win.</em></h1>
+      <h1 class="display"><span data-t="h1a">Find the next</span> <em data-t="h1b">rental win.</em></h1>
       <p class="sub" data-t="sub"></p>
     </div>
     <div class="stats">
@@ -45,6 +45,7 @@
   </section>
 
   <section class="filters" aria-label="Filters">
+    <div class="seg rooms-seg" id="rooms" role="group" aria-label="Rooms"></div>
     <div class="tabs" id="tabs" role="group" aria-label="Verdict"><span class="mark" id="mark" aria-hidden="true"></span></div>
     <label class="field"><span data-t="district">District</span><select id="f-dist"></select></label>
     <label class="field"><span data-t="size">Size</span><select id="f-size"></select></label>
@@ -56,6 +57,8 @@
       <h2 class="display" id="calc-title" data-t="calc">Profit calculator</h2>
       <label><span data-t="rent">Monthly rent</span> <b id="rent-label"></b>
         <input id="c-rent" type="range" min="800000" max="2200000" step="50000" value="1300000"></label>
+      <label><span data-t="rent2">2-room rent / month</span> <b id="rent2-label"></b>
+        <input id="c-rent2" type="range" min="1000000" max="3000000" step="50000" value="1800000"></label>
       <label><span data-t="reno">Renovation</span> <b id="reno-label"></b>
         <input id="c-reno" type="range" min="0" max="30000000" step="1000000" value="15000000"></label>
       <p data-t="calcNote"></p>
