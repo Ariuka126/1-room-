@@ -1,32 +1,38 @@
-// Ulaanbaatar 1-room homes: renders data/listings.json as filterable cards.
+// Ulaanbaatar 1-room homes: renders data/listings.json as filterable, animated cards.
 const T = {
   en: {
-    kicker: 'Family property search', title: 'Ulaanbaatar 1-room homes',
-    sub: 'One-room homes for sale, picked for buying, renovating and renting out.',
-    verdict: 'Verdict', district: 'District', size: 'Size', maxPrice: 'Max price', sort: 'Sort by',
-    calc: 'Profit calculator', rent: 'Monthly rent (₮)', reno: 'Renovation cost (₮)',
-    calcNote: 'Profit = rent × 0.9 − ₮100,000 for vacancy and fees. Homes that are new or already renovated skip the renovation cost.',
-    profit: 'Profit / month', payback: 'Payback', map: 'Map', listing: 'Listing', photo: 'Tap to see photo',
-    updated: d => `From unegui.mn · updated ${d} · checked every evening at 7 PM`,
-    empty: 'No homes match these filters.',
+    brand: 'UB Homes', live: 'Checked every night · 7 PM',
+    h1a: 'Find the next', h1b: '1‑room win.',
+    sub: 'Every 1-room home for sale on Unegui, scored for buying, renovating and renting out. Tap Details on any card for the full story.',
+    statHomes: 'homes found', statCheck: 'worth a visit', statBest: 'best payback',
+    district: 'District', size: 'Size', maxPrice: 'Max price', sort: 'Sort',
+    calc: 'Profit calculator', rent: 'Monthly rent', reno: 'Renovation',
+    calcNote: 'Profit = rent × 0.9 − ₮100,000 for empty months and fees. Chingeltei rents ₮300,000 more. Homes that are new or already renovated skip the renovation cost.',
+    profit: 'Profit / month', payback: 'Payback', ppm: 'Price per m²', map: 'Map', details: 'Details',
+    seePhoto: 'See photo', photo: 'Tap to see photo', openListing: 'Open listing', close: 'Close',
+    updated: d => `From unegui.mn · updated ${d}`,
+    empty: 'No homes match. Try another district, size or verdict.',
     foot: 'Rent and renovation are estimates, not quotes. Map links point to the area, not the exact door. Check the papers and the building before you buy.',
-    all: 'All', check: 'Check first', maybe: 'Maybe', skip: 'Skip', any: 'Any size',
+    all: 'All', check: 'Check first', maybe: 'Maybe', skip: 'Skip', allD: 'All districts', any: 'Any size',
     sPay: 'Fastest payback', sPrice: 'Lowest price', sPpm: 'Lowest price per m²',
     yrs: 'yrs', mo: '/ mo', unknownSize: 'size not given',
     count: (n, total) => `Showing ${n} of ${total} homes`,
     toLight: 'Switch to light mode', toDark: 'Switch to dark mode'
   },
   mn: {
-    kicker: 'Гэр бүлийн үл хөдлөх хайлт', title: 'Улаанбаатарын 1 өрөө байрнууд',
-    sub: 'Худалдаж аваад, засаад, түрээслэхэд тохирох 1 өрөө байрнууд.',
-    verdict: 'Дүгнэлт', district: 'Дүүрэг', size: 'Талбай', maxPrice: 'Дээд үнэ', sort: 'Эрэмбэлэх',
-    calc: 'Ашгийн тооцоолуур', rent: 'Сарын түрээс (₮)', reno: 'Засварын зардал (₮)',
-    calcNote: 'Ашиг = түрээс × 0.9 − 100,000₮ (сул зогсолт, төлбөр). Шинэ эсвэл засвартай байранд засварын зардал тооцохгүй.',
-    profit: 'Сарын ашиг', payback: 'Нөхөгдөх', map: 'Газрын зураг', listing: 'Зар', photo: 'Зураг харах',
-    updated: d => `unegui.mn · ${d}-нд шинэчилсэн · орой бүр 19:00 цагт шалгана`,
-    empty: 'Шүүлтүүрт тохирох байр алга.',
+    brand: 'UB Байр', live: 'Орой бүр 19:00 цагт шалгана',
+    h1a: 'Дараагийн ашигтай', h1b: '1 өрөө.',
+    sub: 'Unegui дээр зарагдаж буй 1 өрөө байруудыг худалдан авах, засах, түрээслэх талаас нь үнэлэв. Дэлгэрэнгүйг үзэхийн тулд картын товчийг дарна уу.',
+    statHomes: 'байр олдсон', statCheck: 'үзэх нь зүйтэй', statBest: 'хамгийн хурдан нөхөгдөх',
+    district: 'Дүүрэг', size: 'Талбай', maxPrice: 'Дээд үнэ', sort: 'Эрэмбэ',
+    calc: 'Ашгийн тооцоолуур', rent: 'Сарын түрээс', reno: 'Засвар',
+    calcNote: 'Ашиг = түрээс × 0.9 − 100,000₮ (сул сар, төлбөр). Чингэлтэйд түрээс 300,000₮ илүү. Шинэ эсвэл засвартай байранд засварын зардал тооцохгүй.',
+    profit: 'Сарын ашиг', payback: 'Нөхөгдөх', ppm: 'м² үнэ', map: 'Газрын зураг', details: 'Дэлгэрэнгүй',
+    seePhoto: 'Зураг харах', photo: 'Зураг харах', openListing: 'Зар нээх', close: 'Хаах',
+    updated: d => `unegui.mn · ${d}-нд шинэчилсэн`,
+    empty: 'Тохирох байр алга. Өөр дүүрэг, талбай эсвэл дүгнэлт сонгоно уу.',
     foot: 'Түрээс ба засварын зардал таамаг. Газрын зураг байршлыг ойролцоогоор заана. Худалдан авахаас өмнө бичиг баримт, барилгыг шалгаарай.',
-    all: 'Бүгд', check: 'Эхэлж үзэх', maybe: 'Магадгүй', skip: 'Алгасах', any: 'Бүх хэмжээ',
+    all: 'Бүгд', check: 'Эхэлж үзэх', maybe: 'Магадгүй', skip: 'Алгасах', allD: 'Бүх дүүрэг', any: 'Бүх хэмжээ',
     sPay: 'Хурдан нөхөгдөх', sPrice: 'Хямд үнэ', sPpm: 'м² үнэ хямд',
     yrs: 'жил', mo: '/ сар', unknownSize: 'талбай тодорхойгүй',
     count: (n, total) => `${total} байраас ${n}-г харуулж байна`,
@@ -36,57 +42,77 @@ const T = {
 const DISTRICTS = {
   bz: { en: 'Bayanzurkh', mn: 'Баянзүрх' }, ku: { en: 'Khan-Uul', mn: 'Хан-Уул' },
   sh: { en: 'Songinokhairkhan', mn: 'Сонгинохайрхан' }, ch: { en: 'Chingeltei', mn: 'Чингэлтэй' },
-  bg: { en: 'Bayangol', mn: 'Баянгол' }, sb: { en: 'Sukhbaatar', mn: 'Сүхбаатар' }
+  bg: { en: 'Bayangol', mn: 'Баянгол' }, sb: { en: 'Sukhbaatar', mn: 'Сүхбаатар' },
+  bn: { en: 'Baganuur', mn: 'Багануур' }, na: { en: 'Nalaikh', mn: 'Налайх' }, bt: { en: 'Bagakhangai', mn: 'Багахангай' }
 };
+const VERDICTS = ['all', 'check', 'maybe', 'skip'];
+const CHINGELTEI_EXTRA = 300000;
 
 const store = {
   get(k, d) { try { return localStorage.getItem(k) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch { /* storage unavailable */ } }
 };
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 const state = {
   lang: store.get('lang', 'en'), theme: store.get('theme', 'dark'),
   verdict: 'all', dist: 'all', minSize: 0, maxPrice: null, sort: 'payback',
-  rent: 1300000, reno: 15000000
+  rent: 1300000, reno: 15000000, open: null
 };
 let data = { updated: '', listings: [] };
 
 const $ = id => document.getElementById(id);
 const round = (x, d = 2) => Math.round(x * 10 ** d) / 10 ** d;
-const money = m => state.lang === 'mn' ? `${round(m)} сая ₮` : `₮${round(m)}M`;
+const money = m => state.lang === 'mn' ? `${round(m, 1)} сая ₮` : `₮${round(m, 1)}M`;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 function compute(l) {
-  const profit = state.rent * 0.9 - 100000;
+  const rent = state.rent + (l.district === 'ch' ? CHINGELTEI_EXTRA : 0);
+  const profit = rent * 0.9 - 100000;
   const cost = l.price + (l.needsRenovation ? state.reno : 0);
   return { profit, payback: profit > 0 ? cost / (profit * 12) : Infinity, ppm: l.size ? l.price / l.size : Infinity };
 }
 
-function cardHtml(l, t) {
+function labels(l, t) {
   const c = compute(l);
-  const d = DISTRICTS[l.district]?.[state.lang] ?? '';
-  const size = l.size ? `${l.size} m²` : t.unknownSize;
-  const ppm = isFinite(c.ppm) ? (state.lang === 'mn' ? `м² ${money(c.ppm / 1e6)}` : `${money(c.ppm / 1e6)} / m²`) : '';
+  return {
+    c,
+    price: money(l.price / 1e6),
+    size: l.size ? `${l.size} m²` : t.unknownSize,
+    district: DISTRICTS[l.district]?.[state.lang] ?? '',
+    ppm: isFinite(c.ppm) ? `${money(c.ppm / 1e6)} / m²` : '',
+    payback: isFinite(c.payback) ? `${round(c.payback, 1)} ${t.yrs}` : '—',
+    profit: c.profit > 0 ? `${money(c.profit / 1e6)} ${t.mo}` : '—',
+    // Bar fills as payback gets shorter: 6 years or less is full, 20 years or more is nearly empty.
+    bar: isFinite(c.payback) ? Math.max(6, Math.min(100, (20 - c.payback) / 14 * 100)) : 6
+  };
+}
+
+const PIN = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+const PIC = '<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>';
+
+function cardHtml(l, t, i) {
+  const x = labels(l, t);
   // unegui.mn sends a small logo instead of the photo when it is shown on another site,
   // so drop any image that comes back logo-sized and let the box link to the real photo.
   const img = l.photo ? `<img src="${esc(l.photo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth<300)this.remove()" onerror="this.remove()">` : '';
+  const badge = `<span class="badge ${esc(l.verdict)}">${esc(t[l.verdict])}</span>`;
   const photo = l.photo
-    ? `<a class="photo" href="${esc(l.photo)}" target="_blank" rel="noopener noreferrer"><span>📷 ${esc(t.photo)}</span>${img}</a>`
-    : `<div class="photo"></div>`;
-  return `<article class="card">
+    ? `<a class="photo" href="${esc(l.photo)}" target="_blank" rel="noopener noreferrer">${PIC}<span>${esc(t.photo)}</span>${img}${badge}</a>`
+    : `<div class="photo">${PIC}${badge}</div>`;
+  return `<article class="card" style="animation-delay:${Math.min(i, 12) * 60}ms">
   ${photo}
   <div class="body">
-    <div class="row"><span class="badge ${l.verdict}">${esc(t[l.verdict])}</span><span class="small muted">${esc(ppm)}</span></div>
-    <div class="price">${esc(money(l.price / 1e6))}</div>
-    <div class="meta">${esc(size)} · ${esc(d)}</div>
-    <div class="area">${esc(l.area)}</div>
-    <div class="nums">
-      <div><span>${esc(t.profit)}</span><span>${c.profit > 0 ? esc(money(c.profit / 1e6) + ' ' + t.mo) : '—'}</span></div>
-      <div><span>${esc(t.payback)}</span><span>${isFinite(c.payback) ? esc(round(c.payback, 1) + ' ' + t.yrs) : '—'}</span></div>
+    <div class="row"><span class="price display">${esc(x.price)}</span><span class="small muted">${esc(x.ppm)}</span></div>
+    <div class="meta"><strong>${esc(x.size)}</strong> · ${esc(x.district)}${l.area ? ` <span class="muted">· ${esc(l.area)}</span>` : ''}</div>
+    <div class="meter">
+      <div class="row"><span>${esc(t.payback)}</span><strong>${esc(x.payback)}</strong></div>
+      <div class="track"><div class="fill ${esc(l.verdict)}" style="width:${x.bar}%"></div></div>
+      <div>${esc(t.profit)} <strong>${esc(x.profit)}</strong></div>
     </div>
     <div class="actions">
-      ${l.map ? `<a class="btn primary" href="${esc(l.map)}" target="_blank" rel="noopener"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>${esc(t.map)}</a>` : ''}
-      <a class="btn ghost" href="${esc(l.link)}" target="_blank" rel="noopener">${esc(t.listing)}</a>
+      ${l.map ? `<a class="btn solid" href="${esc(l.map)}" target="_blank" rel="noopener">${PIN}${esc(t.map)}</a>` : ''}
+      <button class="btn ghost" type="button" data-open="${esc(l.id)}">${esc(t.details)}</button>
     </div>
   </div>
 </article>`;
@@ -97,50 +123,134 @@ function fillSelect(el, opts, value) {
   el.value = String(value);
 }
 
+function countUp(el, to, suffix = '') {
+  if (reduceMotion.matches || !isFinite(to)) { el.textContent = isFinite(to) ? to + suffix : '—'; return; }
+  const start = performance.now(), dec = Number.isInteger(to) ? 0 : 1;
+  const step = now => {
+    const p = Math.min(1, (now - start) / 900), e = 1 - (1 - p) ** 3;
+    el.textContent = (to * e).toFixed(dec) + suffix;
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+function renderStats(animate) {
+  const t = T[state.lang], L = data.listings;
+  const best = Math.min(...L.map(l => compute(l).payback));
+  const vals = [[$('s-total'), L.length, ''], [$('s-check'), L.filter(l => l.verdict === 'check').length, ''], [$('s-best'), isFinite(best) ? round(best, 1) : Infinity, ' ' + t.yrs]];
+  vals.forEach(([el, v, s]) => animate ? countUp(el, v, s) : (el.textContent = isFinite(v) ? v + s : '—'));
+}
+
 function renderControls() {
   const t = T[state.lang];
   document.documentElement.lang = state.lang;
   document.documentElement.dataset.theme = state.theme;
   $('theme').setAttribute('aria-label', state.theme === 'dark' ? t.toLight : t.toDark);
+  $('sh-close').setAttribute('aria-label', t.close);
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === state.lang)));
   document.querySelectorAll('[data-t]').forEach(el => { const v = t[el.dataset.t]; if (typeof v === 'string') el.textContent = v; });
-  $('pills').innerHTML = ['all', 'check', 'maybe', 'skip'].map(v =>
-    `<button type="button" data-verdict="${v}" aria-pressed="${state.verdict === v}">${esc(t[v])}</button>`).join('');
+  $('tabs').querySelectorAll('button').forEach(b => b.remove());
+  $('tabs').insertAdjacentHTML('beforeend', VERDICTS.map(v =>
+    `<button type="button" data-verdict="${v}" aria-pressed="${state.verdict === v}">${esc(t[v])}</button>`).join(''));
+  $('mark').style.transform = `translateX(${VERDICTS.indexOf(state.verdict) * 100}%)`;
   const used = [...new Set(data.listings.map(l => l.district))].filter(k => DISTRICTS[k]);
-  fillSelect($('f-dist'), [{ v: 'all', label: t.all }, ...used.map(k => ({ v: k, label: DISTRICTS[k][state.lang] }))], state.dist);
+  fillSelect($('f-dist'), [{ v: 'all', label: t.allD }, ...used.map(k => ({ v: k, label: DISTRICTS[k][state.lang] }))], state.dist);
   fillSelect($('f-size'), [{ v: 0, label: t.any }, { v: 28, label: '28+ m²' }, { v: 30, label: '30+ m²' }, { v: 35, label: '35+ m²' }, { v: 40, label: '40+ m²' }], state.minSize);
   fillSelect($('f-sort'), [{ v: 'payback', label: t.sPay }, { v: 'price', label: t.sPrice }, { v: 'ppm', label: t.sPpm }], state.sort);
-  $('max-label').textContent = money(state.maxPrice);
   $('updated').textContent = data.updated ? t.updated(data.updated) : '';
+  renderCalc();
 }
 
-function renderCards() {
-  const t = T[state.lang];
+function renderCalc() {
+  $('rent-label').textContent = money(state.rent / 1e6);
+  $('reno-label').textContent = money(state.reno / 1e6);
+  $('max-label').textContent = money(state.maxPrice);
+}
+
+function filtered() {
   const list = data.listings.filter(l =>
     (state.verdict === 'all' || l.verdict === state.verdict) &&
     (state.dist === 'all' || l.district === state.dist) &&
     (state.minSize === 0 || (l.size ?? 0) >= state.minSize) &&
     l.price <= state.maxPrice * 1e6);
   const key = { payback: l => compute(l).payback, price: l => l.price, ppm: l => compute(l).ppm }[state.sort];
-  list.sort((a, b) => key(a) - key(b));
-  $('grid').innerHTML = list.map(l => cardHtml(l, t)).join('');
-  $('empty').hidden = list.length > 0;
-  $('count').textContent = t.count(list.length, data.listings.length);
-  $('max-label').textContent = money(state.maxPrice);
+  return list.sort((a, b) => key(a) - key(b));
 }
 
-function render() { renderControls(); renderCards(); }
+// Full redraw replays the entrance animation; used when the set of cards changes.
+function renderCards() {
+  const t = T[state.lang], list = filtered();
+  $('grid').innerHTML = list.map((l, i) => cardHtml(l, t, i)).join('');
+  $('empty').hidden = list.length > 0;
+  $('count').textContent = t.count(list.length, data.listings.length);
+  renderCalc();
+}
+
+// Calculator moves only update numbers in place, so the bars slide instead of the cards re-entering.
+function updateNumbers() {
+  const t = T[state.lang];
+  const cards = [...$('grid').querySelectorAll('.card')];
+  const list = filtered();
+  if (state.sort === 'payback' && cards.length === list.length &&
+      list.every((l, i) => cards[i].querySelector('[data-open]')?.dataset.open === String(l.id))) {
+    list.forEach((l, i) => {
+      const x = labels(l, t), card = cards[i];
+      card.querySelector('.meter .row strong').textContent = x.payback;
+      card.querySelector('.meter > div:last-child strong').textContent = x.profit;
+      card.querySelector('.fill').style.width = x.bar + '%';
+    });
+    renderCalc();
+  } else {
+    renderCards();
+  }
+  renderStats(false);
+  if (state.open) fillSheet();
+}
+
+function fillSheet() {
+  const t = T[state.lang], l = data.listings.find(x => String(x.id) === state.open);
+  if (!l) return;
+  const x = labels(l, t);
+  $('sh-badge').className = 'badge ' + l.verdict;
+  $('sh-badge').textContent = t[l.verdict];
+  $('sh-price').textContent = x.price;
+  $('sh-area').textContent = [x.size, x.district, l.area].filter(Boolean).join(' · ');
+  $('sh-profit').textContent = x.profit;
+  $('sh-payback').textContent = x.payback;
+  $('sh-ppm').textContent = x.ppm || '—';
+  $('sh-note').textContent = l.note || '';
+  const set = (id, href) => { const a = $(id); a.hidden = !href; if (href) a.href = href; };
+  set('sh-photo', l.photo); set('sh-map', l.map); set('sh-link', l.link);
+}
+
+function openSheet(id) {
+  state.open = String(id);
+  fillSheet();
+  const d = $('sheet');
+  if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
+}
+
+function render() { renderControls(); renderCards(); renderStats(false); if (state.open) fillSheet(); }
 
 function bind() {
   $('theme').addEventListener('click', () => { state.theme = state.theme === 'dark' ? 'light' : 'dark'; store.set('theme', state.theme); renderControls(); });
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => { state.lang = b.dataset.lang; store.set('lang', state.lang); render(); }));
-  $('pills').addEventListener('click', e => { const b = e.target.closest('[data-verdict]'); if (b) { state.verdict = b.dataset.verdict; render(); } });
+  $('tabs').addEventListener('click', e => { const b = e.target.closest('[data-verdict]'); if (b) { state.verdict = b.dataset.verdict; renderControls(); renderCards(); } });
   $('f-dist').addEventListener('change', e => { state.dist = e.target.value; renderCards(); });
   $('f-size').addEventListener('change', e => { state.minSize = Number(e.target.value); renderCards(); });
   $('f-sort').addEventListener('change', e => { state.sort = e.target.value; renderCards(); });
   $('f-max').addEventListener('input', e => { state.maxPrice = Number(e.target.value); renderCards(); });
-  $('c-rent').addEventListener('input', e => { state.rent = Number(e.target.value) || 0; renderCards(); });
-  $('c-reno').addEventListener('input', e => { state.reno = Number(e.target.value) || 0; renderCards(); });
+  $('c-rent').addEventListener('input', e => { state.rent = Number(e.target.value) || 0; updateNumbers(); });
+  $('c-reno').addEventListener('input', e => { state.reno = Number(e.target.value) || 0; updateNumbers(); });
+  $('grid').addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openSheet(b.dataset.open); });
+  const sheet = $('sheet');
+  $('sh-close').addEventListener('click', () => sheet.close());
+  // A click on the dimmed area outside the panel closes it.
+  sheet.addEventListener('click', e => {
+    const r = sheet.getBoundingClientRect();
+    if (e.target === sheet && (e.clientY < r.top || e.clientX < r.left || e.clientX > r.right || e.clientY > r.bottom)) sheet.close();
+  });
+  sheet.addEventListener('close', () => { state.open = null; });
 }
 
 async function init() {
@@ -156,6 +266,8 @@ async function init() {
   const slider = $('f-max');
   slider.min = lo; slider.max = hi; slider.value = hi;
   state.maxPrice = hi;
-  render();
+  renderControls();
+  renderCards();
+  renderStats(true);
 }
 init();

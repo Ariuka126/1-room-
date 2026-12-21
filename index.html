@@ -4,21 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ulaanbaatar 1-room homes</title>
-<meta name="description" content="One-room homes for sale in Ulaanbaatar, picked for buying, renovating and renting out.">
+<meta name="description" content="One-room homes for sale in Ulaanbaatar, scored for buying, renovating and renting out.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="orb a" aria-hidden="true"></div>
+<div class="orb b" aria-hidden="true"></div>
 <div class="wrap">
   <header class="top">
-    <div class="intro">
-      <span class="kicker" data-t="kicker">Family property search</span>
-      <h1 data-t="title">Ulaanbaatar 1-room homes</h1>
-      <p class="sub" data-t="sub">One-room homes for sale, picked for buying, renovating and renting out.</p>
+    <div class="brand display">
+      <span class="logo"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+      <span data-t="brand">UB Homes</span>
     </div>
     <div class="switches">
+      <span class="chip"><span class="dot"></span><span data-t="live">Checked every night · 7 PM</span></span>
       <button id="theme" class="icon-btn" type="button" aria-label="Switch to light mode">
         <svg class="sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -30,55 +32,69 @@
     </div>
   </header>
 
-  <section class="controls">
-    <div class="filters">
-      <div class="field">
-        <span class="label" data-t="verdict">Verdict</span>
-        <div class="pills" id="pills"></div>
-      </div>
-      <div class="field">
-        <label class="label" for="f-dist" data-t="district">District</label>
-        <select id="f-dist"></select>
-      </div>
-      <div class="field">
-        <label class="label" for="f-size" data-t="size">Size</label>
-        <select id="f-size"></select>
-      </div>
-      <div class="field grow">
-        <label class="label" for="f-max"><span data-t="maxPrice">Max price</span>: <strong id="max-label"></strong></label>
-        <input id="f-max" type="range" step="5">
-      </div>
-      <div class="field">
-        <label class="label" for="f-sort" data-t="sort">Sort by</label>
-        <select id="f-sort"></select>
-      </div>
+  <section class="hero">
+    <div class="hero-text">
+      <h1 class="display"><span data-t="h1a">Find the next</span> <em data-t="h1b">1‑room win.</em></h1>
+      <p class="sub" data-t="sub"></p>
     </div>
-    <div class="calc">
-      <span class="calc-title" data-t="calc">Profit calculator</span>
-      <div class="calc-row">
-        <div class="field">
-          <label for="c-rent" data-t="rent">Monthly rent (₮)</label>
-          <input id="c-rent" type="number" min="0" step="50000" value="1300000" inputmode="numeric">
-        </div>
-        <div class="field">
-          <label for="c-reno" data-t="reno">Renovation cost (₮)</label>
-          <input id="c-reno" type="number" min="0" step="1000000" value="15000000" inputmode="numeric">
-        </div>
-      </div>
-      <span class="calc-note" data-t="calcNote"></span>
+    <div class="stats">
+      <div class="stat"><b class="display" id="s-total">–</b><span data-t="statHomes">homes found</span></div>
+      <div class="stat"><b class="display" id="s-check">–</b><span data-t="statCheck">worth a visit</span></div>
+      <div class="stat"><b class="display" id="s-best">–</b><span data-t="statBest">best payback</span></div>
     </div>
   </section>
 
-  <div class="bar">
-    <span id="count" class="count"></span>
-    <span id="updated" class="muted small"></span>
-  </div>
+  <section class="filters" aria-label="Filters">
+    <div class="tabs" id="tabs" role="group" aria-label="Verdict"><span class="mark" id="mark" aria-hidden="true"></span></div>
+    <label class="field"><span data-t="district">District</span><select id="f-dist"></select></label>
+    <label class="field"><span data-t="size">Size</span><select id="f-size"></select></label>
+    <label class="field price-field"><span data-t="maxPrice">Max price</span><input id="f-max" type="range" step="5"><strong id="max-label"></strong></label>
+  </section>
 
-  <main id="grid" class="grid" aria-live="polite"></main>
-  <p id="empty" class="empty" hidden data-t="empty">No homes match these filters.</p>
+  <div class="layout">
+    <aside class="calc" aria-labelledby="calc-title">
+      <h2 class="display" id="calc-title" data-t="calc">Profit calculator</h2>
+      <label><span data-t="rent">Monthly rent</span> <b id="rent-label"></b>
+        <input id="c-rent" type="range" min="800000" max="2200000" step="50000" value="1300000"></label>
+      <label><span data-t="reno">Renovation</span> <b id="reno-label"></b>
+        <input id="c-reno" type="range" min="0" max="30000000" step="1000000" value="15000000"></label>
+      <p data-t="calcNote"></p>
+    </aside>
+    <section class="results">
+      <div class="bar">
+        <div class="bar-text"><strong id="count"></strong><span id="updated" class="small"></span></div>
+        <label class="field sort-field"><span data-t="sort">Sort</span><select id="f-sort"></select></label>
+      </div>
+      <main id="grid" class="grid" aria-live="polite"></main>
+      <p id="empty" class="empty" hidden data-t="empty"></p>
+    </section>
+  </div>
 
   <footer class="foot" data-t="foot"></footer>
 </div>
+
+<dialog id="sheet" class="sheet" aria-labelledby="sh-area">
+  <div class="grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <div>
+      <span id="sh-badge" class="badge"></span>
+      <div id="sh-price" class="price display"></div>
+      <div id="sh-area" class="muted"></div>
+    </div>
+    <button class="close" type="button" id="sh-close" aria-label="Close"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="facts">
+    <div><span data-t="profit">Profit / month</span><b id="sh-profit"></b></div>
+    <div><span data-t="payback">Payback</span><b id="sh-payback"></b></div>
+    <div><span data-t="ppm">Price per m²</span><b id="sh-ppm"></b></div>
+  </div>
+  <p id="sh-note" class="note"></p>
+  <div class="actions">
+    <a id="sh-photo" class="btn accent" target="_blank" rel="noopener noreferrer" data-t="seePhoto">See photo</a>
+    <a id="sh-map" class="btn solid" target="_blank" rel="noopener" data-t="map">Map</a>
+    <a id="sh-link" class="btn ghost" target="_blank" rel="noopener" data-t="openListing">Open listing</a>
+  </div>
+</dialog>
 <script src="app.js"></script>
 </body>
 </html>
