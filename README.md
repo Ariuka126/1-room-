@@ -10,7 +10,17 @@ A small static website that shows one-room homes for sale in Ulaanbaatar as phot
 ## Files
 
 - `index.html`, `style.css`, `app.js`: the site. No build step.
-- `data/listings.json`: the listings. A nightly search updates this file.
+- `api/listings.js`: Vercel Function that reads active listings from Supabase.
+- `supabase/schema.sql`: the `listings` table and its read-only public policy.
+- `scripts/seed.mjs`: upserts a listings JSON file into Supabase (service role key).
+- `data/listings.json`: the first 26 listings; the site falls back to it if the API is unavailable.
+
+## Hosting
+
+Deployed on Vercel (project `ub-1room-homes`), with Supabase connected through the Vercel Marketplace, which sets `SUPABASE_URL`, `SUPABASE_ANON_KEY` and `SUPABASE_SERVICE_ROLE_KEY`.
+
+1. Run `supabase/schema.sql` once in the Supabase SQL editor.
+2. `vercel env pull .env.local`, then `node --env-file=.env.local scripts/seed.mjs` to load the listings.
 
 ## Data format
 

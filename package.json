@@ -1,0 +1,8 @@
+{
+  "name": "ub-1room-homes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node scripts/seed.mjs"
+  }
+}

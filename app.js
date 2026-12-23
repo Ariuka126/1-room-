@@ -265,11 +265,16 @@ function bind() {
 
 async function init() {
   bind();
-  try {
-    const res = await fetch('data/listings.json', { cache: 'no-cache' });
-    data = await res.json();
-  } catch (err) {
-    console.error('Could not load listings', err);
+  // Prefer the Supabase-backed API; fall back to the bundled file.
+  for (const src of ['/api/listings', 'data/listings.json']) {
+    try {
+      const res = await fetch(src, { cache: 'no-cache' });
+      if (!res.ok) continue;
+      const json = await res.json();
+      if (Array.isArray(json.listings) && json.listings.length) { data = json; break; }
+    } catch (err) {
+      console.warn('Could not load listings from', src, err);
+    }
   }
   const prices = data.listings.map(l => l.price / 1e6);
   const lo = Math.floor(Math.min(...prices, 100) / 5) * 5, hi = Math.ceil(Math.max(...prices, 100) / 5) * 5;
