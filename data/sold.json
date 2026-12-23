@@ -1,0 +1,20 @@
+{
+ "homes": [
+  {
+   "id": "10984002",
+   "link": "https://www.unegui.mn/adv/10984002_bzd-8-r-khoroo-ulaankhuarand-sky-apartment-iin-zuun-tald-2-oroo-bair-khudaldana/",
+   "rooms": 2,
+   "district": "bz",
+   "area": "8-р хороо",
+   "price": 123000000,
+   "size": 37,
+   "needsRenovation": false,
+   "verdict": "check",
+   "dateFound": "2026-12-21",
+   "posted": "2026-12-20",
+   "gone": "2026-12-23",
+   "days": 3,
+   "reason": "sold"
+  }
+ ]
+}
