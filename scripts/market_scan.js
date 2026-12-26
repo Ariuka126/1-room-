@@ -84,14 +84,16 @@ window.ubScan = { state: 'starting', out: '' };
     let done = 0;
     await pool(jobs, 3, async ([r, n]) => { read(r, await get(`${BASE}${r}-r/?page=${n}`)); S.state = `pages ${++done}/${jobs.length}`; });
 
-    // Tracked homes missing from the lists: open the ad itself. unegui marks removed ads as "gone".
+    // Tracked homes missing from the lists: open the ad itself to see if it is closed or gone.
     const code = { 0: '0', 1: '1', 2: '2', 3: '3', 4: '4', 5: '5', 6: '6', 7: 'a', 14: 'b', 21: 'c', 28: 'd' };
     const gone = [], unknown = [], prices = {};
     const missing = tracked.filter(l => !ads.has(+l.id));
     await pool(missing, 3, async l => {
       const html = (await get(l.link.replace('https://www.unegui.mn', ''))).replace(/\\"/g, '"');
-      if (html.includes('"advert_view"')) return;
-      if (!/"status":"gone"/.test(html) && !/<title>404/.test(html)) { unknown.push(l.id); return; }
+      // A closed ad keeps its full page and only says so in "is_closed"; later the page says it no longer exists.
+      const closed = (html.match(/"is_closed":(true|false)/) || [])[1] === 'true';
+      if (!closed && html.includes('"advert_view"')) return;
+      if (!closed && !/"status":"gone"/.test(html) && !/<title>(404|Энэ зар одоо байхгүй)/.test(html)) { unknown.push(l.id); return; }
       // Same home under another ad: same size, similar price and a shared building or street name.
       const mine = names(l.link);
       const twin = [...ads.values()].find(a => a.id !== +l.id && a.ub && a.rooms === (l.rooms || 1) && a.dist === l.district &&
