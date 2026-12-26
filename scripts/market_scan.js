@@ -1,7 +1,7 @@
 // Market scan. Runs inside an open unegui.mn tab (Claude in Chrome's javascript_tool), because the
 // site only answers a real browser. It only reads public list and ad pages.
 //
-// 1. Run this whole file in the tab. It works in the background (about 1-2 minutes).
+// 1. Run this whole file in the tab. It works in the background (about 2-3 minutes).
 // 2. Poll `ubScan.state` until it says "done" (or "error: ...").
 // 3. Read `ubScan.out` in slices of 950 characters (`ubScan.out.slice(0,950)`, ...), join them
 //    unchanged, save as scan.json, and run `python3 scripts/update.py scan.json`.
@@ -45,6 +45,58 @@ window.ubScan = { state: 'starting', out: '' };
   // Building and street names in an ad link, without the words every ad uses.
   const COMMON = /^(oroo|uruu|bair|bair[a-z]*|zarna|zarn|khudaldana|khudaldaa|oron|suuts|khotkhon[a-z]*|khoroo|khoroolo?l[a-z]*|shine|tald|khoino|baruun|zuun|urd|khoid|khazhuud|davkhar[a-z]*|togoo|tusdaa|tustai|zasvar[a-z]*|tavilga[a-z]*|buren|belen|khiamd|iaaraltai|duureg|surguul[a-z]*|tsetserleg[a-z]*|emneleg[a-z]*|emnelgiin|toirog|toirgiin|ulaankhuaran[a-z]*|ugsarmal[a-z]*|residence|apartment|town)$/;
   const names = href => new Set((href.match(/adv\/\d+_([^/]*)/)?.[1] || '').split('-').filter(w => /^[a-z]{4,}$/.test(w) && !COMMON.test(w)));
+  // Size bands in m² (upper limits; the last band is open).
+  const BANDS = { 1: [25, 31, 36, 999], 2: [40, 47, 55, 999] };
+  async function readRents() {
+    const RENT = '/l-hdlh/l-hdlh-treesllne/oron-suuts/', seen = new Set(), rows = [], jobs = [];
+    let expected = 0;
+    const read = (rooms, html) => {
+      new DOMParser().parseFromString(html, 'text/html').querySelectorAll('ul.flex.flex-col.gap-4 > li').forEach(li => {
+        const id = ((li.querySelector('a[href*="/adv/"]')?.getAttribute('href') || '').match(/adv\/(\d+)/) || [])[1];
+        if (!id || seen.has(id)) return;
+        seen.add(id);
+        li.querySelectorAll('script,style').forEach(s => s.remove());
+        const t = [], w = document.createTreeWalker(li, NodeFilter.SHOW_TEXT);
+        while (w.nextNode()) { const v = w.currentNode.data.replace(/\s+/g, ' ').trim(); if (v) t.push(v); }
+        const loc = (t.find(s => s.includes(' — ')) || '').split(' — '), title = t[t.length - 1] || '';
+        const z = title.match(/(\d{2,3}(?:[.,]\d+)?) ?(?:м2|мк|м²|m2|м кв)/i), size = z ? +z[1].replace(',', '.') : null;
+        const p = t.map(price).find(v => v);
+        // Under 0.5M is usually a price per day; over 6M is usually a typing mistake.
+        if (loc[0] !== 'Улаанбаатар' || !DIST[loc[1]] || !(p >= 0.5 && p <= 6)) return;
+        rows.push({ rooms, d: DIST[loc[1]], area: loc[2] || '', p, size: size >= 14 && size <= 150 ? size : null, key: [rooms, ...loc, p, size || title].join('|') });
+      });
+    };
+    for (const r of [1, 2]) {
+      const html = await get(`${RENT}${r}-r/?page=1`);
+      const count = +(html.replace(/\\"/g, '"').match(/"count":(\d+)/) || [])[1] || 0;
+      expected += count;
+      read(r, html);
+      for (let n = 2; n <= Math.ceil(count / 60); n++) jobs.push([r, n]);
+    }
+    let done = 0;
+    const all = jobs.length;
+    await pool(jobs, 3, async ([r, n]) => { read(r, await get(`${RENT}${r}-r/?page=${n}`)); S.state = `rent pages ${++done}/${all}`; });
+    const homes = [...new Map(rows.map(x => [x.key, x])).values()];
+    const mid = a => { const s = a.map(x => x.p).sort((x, y) => x - y), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; };
+    const band = x => BANDS[x.rooms].findIndex(b => x.size < b);
+    // A middle taken from few ads is pulled towards the wider group, as if there were 6 average ads more.
+    const pull = (v, n, wide) => (v * n + wide * 6) / (n + 6);
+    // base: [middle rent of all sizes, then of each size band] in millions; null when there are under 5 ads.
+    const base = {}, areas = {};
+    for (const r of [1, 2]) for (const d of Object.values(DIST)) {
+      const s = homes.filter(x => x.rooms === r && x.d === d);
+      if (s.length < 5) continue;
+      base[r + d] = [+mid(s).toFixed(2), ...BANDS[r].map((_, i) => { const b = s.filter(x => x.size && band(x) === i); return b.length < 5 ? null : +pull(mid(b), b.length, mid(s)).toFixed(2); })];
+      // areas: how much dearer or cheaper an area is than its district for the same size, and its number of ads.
+      for (const a of new Set(s.map(x => x.area).filter(Boolean))) {
+        const m = s.filter(x => x.area === a);
+        if (m.length < 5) continue;
+        const f = mid(m.map(x => ({ p: x.p / ((x.size && base[r + d][band(x) + 1]) || base[r + d][0]) })));
+        areas[`${r}${d}|${a}`] = [+pull(f, m.length, 1).toFixed(3), m.length];
+      }
+    }
+    return { expected, read: seen.size, homes: homes.length, bands: BANDS, base, areas };
+  }
   try {
     const bust = '?t=' + Date.now();
     const tracked = JSON.parse(await get(RAW + 'listings.json' + bust)).listings;
@@ -83,6 +135,10 @@ window.ubScan = { state: 'starting', out: '' };
     for (const r of [1, 2]) for (let n = 2; n <= Math.ceil(total[r] / 60); n++) jobs.push([r, n]);
     let done = 0;
     await pool(jobs, 3, async ([r, n]) => { read(r, await get(`${BASE}${r}-r/?page=${n}`)); S.state = `pages ${++done}/${jobs.length}`; });
+
+    // Rent ads: monthly rent by district, size and area, for the payback numbers on the website.
+    let rents = null;
+    try { rents = await readRents(); } catch (e) { S.rentError = String(e); } // the website keeps the last good rents
 
     // Tracked homes missing from the lists: open the ad itself to see if it is closed or gone.
     const code = { 0: '0', 1: '1', 2: '2', 3: '3', 4: '4', 5: '5', 6: '6', 7: 'a', 14: 'b', 21: 'c', 28: 'd' };
@@ -149,7 +205,7 @@ window.ubScan = { state: 'starting', out: '' };
     const weeks = r => Array.from({ length: 16 }, (_, w) => H.filter(x => x.rooms === r && x.age >= w * 7 && x.age < w * 7 + 7).length);
     S.out = JSON.stringify({
       date, maxId, expected: total[1] + total[2], read: ads.size, homes: H.length, first: tracked[0]?.id, n: tracked.length,
-      ages, gone, unknown, prices, weeks: { 1: weeks(1), 2: weeks(2) }, seg: seq
+      ages, gone, unknown, prices, weeks: { 1: weeks(1), 2: weeks(2) }, seg: seq, rents
     });
     S.state = 'done';
   } catch (e) { S.state = 'error: ' + e; }

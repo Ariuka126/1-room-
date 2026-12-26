@@ -1,5 +1,5 @@
 import unittest
-from update import apply, check, posted
+from update import apply, check, good_rents, posted
 
 PTS = [["2026-12-01", 1000], ["2026-12-11", 2000]]
 
@@ -42,6 +42,12 @@ class T(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 check(scan(**bad), [home(1500)])
         check(scan(), [home(1500)])
+
+    def test_partial_rents_refused(self):
+        good = {"expected": 3400, "read": 3390, "base": dict.fromkeys(range(12))}
+        self.assertTrue(good_rents(good))
+        for bad in (None, {**good, "read": 2000}, {**good, "expected": 0, "read": 0}, {**good, "base": {}}):
+            self.assertFalse(good_rents(bad))
 
 
 if __name__ == "__main__":
