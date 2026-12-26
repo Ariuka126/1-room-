@@ -17,7 +17,8 @@
    "note": "Newest and best area but little renovation upside. Similar 1-rooms nearby rent for about 1.6M. Seller says no agents.",
    "map": "https://www.google.com/maps/search/?api=1&query=City+View+khotkhon+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-25",
+   "rentArea": "10-р хороо"
   },
   {
    "id": "10914699",
@@ -35,7 +36,8 @@
    "note": "Fair price per m2. Check building age and heating.",
    "map": "https://www.google.com/maps/search/?api=1&query=Green+Art+khotkhon+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-22",
+   "rentArea": "23-р хороо"
   },
   {
    "id": "10967384",
@@ -53,7 +55,8 @@
    "note": "Low price per m2 and a khotkhon. Listed today.",
    "map": "https://www.google.com/maps/search/?api=1&query=Nisekh+Shurt+khotkhon+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-21"
+   "renewed": "2026-12-21",
+   "rentArea": "Нисэх"
   },
   {
    "id": "10907774",
@@ -71,7 +74,8 @@
    "note": "Low price per m2. Listed twice by the seller.",
    "map": "https://www.google.com/maps/search/?api=1&query=Seoul+Garden+Nisekh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-25",
+   "rentArea": "Нисэх"
   },
   {
    "id": "10969721",
@@ -89,7 +93,8 @@
    "note": "Cheapest per m2 of the list. Check why: building age and papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=Gazarchin+school+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-16"
+   "renewed": "2026-12-16",
+   "rentArea": "19-р хороо"
   },
   {
    "id": "10942272",
@@ -107,7 +112,8 @@
    "note": "Low price per m2. Songinokhairkhan rents may be lower.",
    "map": "https://www.google.com/maps/search/?api=1&query=Unur+Nairamdal+Town+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-26",
+   "rentArea": "34-р хороо"
   },
   {
    "id": "10953952",
@@ -125,7 +131,8 @@
    "note": "Extension may be unregistered; ask for the papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=Tsambagarav+Songinokhairkhan+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-18"
+   "renewed": "2026-12-18",
+   "rentArea": "1-р хороолол"
   },
   {
    "id": "10979982",
@@ -143,7 +150,8 @@
    "note": "Big for a 1-room at a low price per m2. Near school and kindergarten. A 2-room split could raise rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=16th+khoroolol+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-20"
+   "renewed": "2026-12-20",
+   "rentArea": "16-р хороолол"
   },
   {
    "id": "10983565",
@@ -161,7 +169,8 @@
    "note": "Near the Bayanzurkh hospital. Fair price.",
    "map": "https://www.google.com/maps/search/?api=1&query=Urgoo+khotkhon+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-25",
+   "rentArea": "Баянзүрх дүүрэг"
   },
   {
    "id": "10907856",
@@ -179,7 +188,8 @@
    "note": "Fair price per m2 in a khotkhon.",
    "map": "https://www.google.com/maps/search/?api=1&query=Family+Residence+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-22",
+   "rentArea": "37-р хороо"
   },
   {
    "id": "10943087",
@@ -197,7 +207,8 @@
    "note": "Average price.",
    "map": "https://www.google.com/maps/search/?api=1&query=Grand+Residence+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-26",
+   "rentArea": "Офицер"
   },
   {
    "id": "10887656",
@@ -215,7 +226,8 @@
    "note": "Seems already renovated, so you may skip the renovation cost. Check the photos.",
    "map": "https://www.google.com/maps/search/?api=1&query=Sky+Residence+Tsaiz+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-22",
+   "rentArea": "Цайз"
   },
   {
    "id": "10980751",
@@ -233,7 +245,8 @@
    "note": "Higher price per m2.",
    "map": "https://www.google.com/maps/search/?api=1&query=Modnii+2+Bayangol+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-21"
+   "renewed": "2026-12-21",
+   "rentArea": "33-р хороо"
   },
   {
    "id": "10826880",
@@ -251,7 +264,8 @@
    "note": "Expensive per m2 for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=Kh+Apartment+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-21"
+   "renewed": "2026-12-21",
+   "rentArea": "39-р хороо"
   },
   {
    "id": "10951824",
@@ -269,7 +283,8 @@
    "note": "Central location but pricey.",
    "map": "https://www.google.com/maps/search/?api=1&query=15th+khoroolol+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-20"
+   "renewed": "2026-12-20",
+   "rentArea": "5-р хороо"
   },
   {
    "id": "10983792",
@@ -287,7 +302,8 @@
    "note": "Compare with the cheaper 40 m2 one in the same khoroolol.",
    "map": "https://www.google.com/maps/search/?api=1&query=16th+khoroolol+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-22",
+   "rentArea": "16-р хороолол"
   },
   {
    "id": "10979796",
@@ -305,7 +321,8 @@
    "note": "Good size but total cost is too high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=Saikhan+Bulgan+khotkhon+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-20"
+   "renewed": "2026-12-20",
+   "rentArea": "30-р хороо"
   },
   {
    "id": "10891964",
@@ -323,7 +340,8 @@
    "note": "Price too high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=25th+khoroo+Bayangol+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-24"
+   "renewed": "2026-12-24",
+   "rentArea": "25-р эмийн сан"
   },
   {
    "id": "10968961",
@@ -341,7 +359,8 @@
    "note": "Too expensive.",
    "map": "https://www.google.com/maps/search/?api=1&query=Gegeen+Urgoo+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-21"
+   "renewed": "2026-12-21",
+   "rentArea": "29-р хороо"
   },
   {
    "id": "10983343",
@@ -359,7 +378,8 @@
    "note": "Cheapest listing but the title has no size or location. Open it.",
    "map": "",
    "rooms": 1,
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-26",
+   "rentArea": "Viva city"
   },
   {
    "id": "10984061",
@@ -378,7 +398,8 @@
    "map": "https://www.google.com/maps/search/?api=1&query=Khaldvart+hospital+Ulaanbaatar",
    "rooms": 1,
    "renewed": "2026-12-25",
-   "firstPrice": 120000000
+   "firstPrice": 120000000,
+   "rentArea": "Амгалан"
   },
   {
    "id": "10977716",
@@ -396,7 +417,8 @@
    "note": "Size not in the title.",
    "map": "https://www.google.com/maps/search/?api=1&query=Moskva+khoroolol+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-25",
+   "rentArea": "29-р хороо"
   },
   {
    "id": "10820752",
@@ -414,7 +436,8 @@
    "note": "Only 19 m2; very expensive per m2 and hard to rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=Sansar+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-22",
+   "rentArea": "Сансар"
   },
   {
    "id": "10951939",
@@ -995,7 +1018,8 @@
    "verdict": "check",
    "note": "Seller says it is already renovated. Small for a 2-room; may rent closer to a 1-room price.",
    "map": "https://www.google.com/maps/search/?api=1&query=Viva%20city%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-22",
+   "rentArea": "Viva city"
   },
   {
    "id": "10825895",
@@ -1409,7 +1433,8 @@
    "verdict": "skip",
    "note": "High price per m². Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-26",
+   "rentArea": "River stone"
   },
   {
    "id": "10651758",
@@ -2130,7 +2155,8 @@
    "note": "Similar home in the same building for 195M. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
    "renewed": "2026-12-25",
-   "firstPrice": 200000000
+   "firstPrice": 200000000,
+   "rentArea": "River stone"
   },
   {
    "id": "10148984",
@@ -2220,7 +2246,8 @@
    "verdict": "skip",
    "note": "High price per m². Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-23"
+   "renewed": "2026-12-23",
+   "rentArea": "River stone"
   },
   {
    "id": "10985618",
@@ -2383,7 +2410,8 @@
    "note": "Low price per m². Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=Viva%20city%20Khan-Uul%20Ulaanbaatar",
    "renewed": "2026-12-23",
-   "firstPrice": 108000000
+   "firstPrice": 108000000,
+   "rentArea": "Viva city"
   },
   {
    "id": "10838255",
@@ -2725,7 +2753,8 @@
    "verdict": "skip",
    "note": "High price per m². Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-23"
+   "renewed": "2026-12-23",
+   "rentArea": "River stone"
   },
   {
    "id": "10791582",
@@ -3661,7 +3690,8 @@
    "verdict": "skip",
    "note": "A 1-room converted to 2 rooms; ask for the change papers. Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-25",
+   "rentArea": "River stone"
   },
   {
    "id": "10929441",
@@ -4993,7 +5023,8 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Top floor; check the roof. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-26",
+   "rentArea": "River stone"
   },
   {
    "id": "10982820",

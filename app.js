@@ -6,14 +6,15 @@ const T = {
     sub: 'Every 1-room and 2-room home for sale on Unegui, scored for buying, renovating and renting out. Tap Details on any card for the full story.',
     statHomes: 'homes found', statCheck: 'worth a visit', statBest: 'best payback',
     district: 'District', size: 'Size', maxPrice: 'Max price', sort: 'Sort',
-    calc: 'Profit calculator', rent: '1-room rent / month', rent2: '2-room rent / month', reno: '1-room renovation',
+    calc: 'Profit calculator', rent: 'Rent compared with the area', rentUsual: 'Usual rent', reno: '1-room renovation',
     rooms: 'Rooms', anyRooms: 'All homes', r1: '1 room', r2: '2 rooms', roomsBadge: n => `${n} room${n > 1 ? 's' : ''}`,
-    calcNote: 'Profit = rent × 0.9 − ₮100,000 for empty months and fees. Chingeltei rents ₮300,000 more. A 2-room renovation costs a third more than a 1-room. Homes that are new or already renovated skip the renovation cost.',
+    calcNote: 'Each home uses the usual rent for its rooms, size and area, from rent ads on Unegui. Slide to see what happens if rents are lower or higher. Profit = rent × 0.9 − ₮100,000 for empty months and fees. A 2-room renovation costs a third more than a 1-room. Homes that are new or already renovated skip the renovation cost.',
+    likelyRent: 'Likely rent', rentSub: { area: 'From rent ads in the same area.', district: 'From rent ads in the same district, because this exact area has few.', none: 'No rent ads here, so this is a guess based on the cheapest district. Ask a local agent.' },
     profit: 'Profit / month', payback: 'Payback', ppm: 'Price per m²', map: 'Map', details: 'Details',
     seePhoto: 'See photo', photo: 'Tap to see photo', openListing: 'Open listing', close: 'Close',
     updated: d => `From unegui.mn · updated ${d}`,
     empty: 'No homes match. Try another district, size or verdict.',
-    foot: 'Rent and renovation are estimates, not quotes. Map links point to the area, not the exact door. Check the papers and the building before you buy.',
+    foot: 'Rents are the middle of what owners ask on Unegui, and renovation is an estimate. Profit is before income tax. Map links point to the area, not the exact door. Check the papers and the building before you buy.',
     all: 'All', check: 'Check first', maybe: 'Maybe', skip: 'Skip', allD: 'All districts', any: 'Any size',
     sPay: 'Fastest payback', sPrice: 'Lowest price', sPpm: 'Lowest price per m²', sNew: 'Newest ads', sOld: 'Longest on sale',
     onSale: n => n > 120 ? 'On sale 4+ months' : n < 1 ? 'New today' : `On sale ~${n} day${n === 1 ? '' : 's'}`, wasPrice: p => `was ${p}`,
@@ -29,14 +30,15 @@ const T = {
     sub: 'Unegui дээр зарагдаж буй 1 ба 2 өрөө байруудыг худалдан авах, засах, түрээслэх талаас нь үнэлэв. Дэлгэрэнгүйг үзэхийн тулд картын товчийг дарна уу.',
     statHomes: 'байр олдсон', statCheck: 'үзэх нь зүйтэй', statBest: 'хамгийн хурдан нөхөгдөх',
     district: 'Дүүрэг', size: 'Талбай', maxPrice: 'Дээд үнэ', sort: 'Эрэмбэ',
-    calc: 'Ашгийн тооцоолуур', rent: '1 өрөөний сарын түрээс', rent2: '2 өрөөний сарын түрээс', reno: '1 өрөөний засвар',
+    calc: 'Ашгийн тооцоолуур', rent: 'Түрээс, тухайн хавийнхтай харьцуулбал', rentUsual: 'Ердийн түрээс', reno: '1 өрөөний засвар',
     rooms: 'Өрөө', anyRooms: 'Бүх байр', r1: '1 өрөө', r2: '2 өрөө', roomsBadge: n => `${n} өрөө`,
-    calcNote: 'Ашиг = түрээс × 0.9 − 100,000₮ (сул сар, төлбөр). Чингэлтэйд түрээс 300,000₮ илүү. 2 өрөөний засвар 1 өрөөнийхөөс гуравны нэгээр илүү. Шинэ эсвэл засвартай байранд засварын зардал тооцохгүй.',
+    calcNote: 'Байр бүрт Unegui-ийн түрээсийн зараас өрөө, талбай, байршлаар нь ердийн түрээсийг тооцов. Түрээс бага эсвэл их бол яахыг гулсуулж үзээрэй. Ашиг = түрээс × 0.9 − 100,000₮ (сул сар, төлбөр). 2 өрөөний засвар 1 өрөөнийхөөс гуравны нэгээр илүү. Шинэ эсвэл засвартай байранд засварын зардал тооцохгүй.',
+    likelyRent: 'Боломжит түрээс', rentSub: { area: 'Тухайн хавийн түрээсийн зараас тооцов.', district: 'Энэ хавьд түрээсийн зар цөөн тул дүүргийн зараас тооцов.', none: 'Энд түрээсийн зар алга. Хамгийн хямд дүүргийн түрээсээр таамаглав. Орон нутгийн зуучлагчаас асуугаарай.' },
     profit: 'Сарын ашиг', payback: 'Нөхөгдөх', ppm: 'м² үнэ', map: 'Газрын зураг', details: 'Дэлгэрэнгүй',
     seePhoto: 'Зураг харах', photo: 'Зураг харах', openListing: 'Зар нээх', close: 'Хаах',
     updated: d => `unegui.mn · ${d}-нд шинэчилсэн`,
     empty: 'Тохирох байр алга. Өөр дүүрэг, талбай эсвэл дүгнэлт сонгоно уу.',
-    foot: 'Түрээс ба засварын зардал таамаг. Газрын зураг байршлыг ойролцоогоор заана. Худалдан авахаас өмнө бичиг баримт, барилгыг шалгаарай.',
+    foot: 'Түрээс нь Unegui дээр эздийн хүсэж буй үнийн голч, засварын зардал таамаг. Ашиг нь татварын өмнөх дүн. Газрын зураг байршлыг ойролцоогоор заана. Худалдан авахаас өмнө бичиг баримт, барилгыг шалгаарай.',
     all: 'Бүгд', check: 'Эхэлж үзэх', maybe: 'Магадгүй', skip: 'Алгасах', allD: 'Бүх дүүрэг', any: 'Бүх хэмжээ',
     sPay: 'Хурдан нөхөгдөх', sPrice: 'Хямд үнэ', sPpm: 'м² үнэ хямд', sNew: 'Шинэ зар', sOld: 'Удаан зарагдаж буй',
     onSale: n => n > 120 ? '4+ сар зарагдаж байна' : n < 1 ? 'Өнөөдрийн зар' : `~${n} хоног зарагдаж байна`, wasPrice: p => `өмнө нь ${p}`,
@@ -54,7 +56,8 @@ const DISTRICTS = {
   bn: { en: 'Baganuur', mn: 'Багануур' }, na: { en: 'Nalaikh', mn: 'Налайх' }, bt: { en: 'Bagakhangai', mn: 'Багахангай' }
 };
 const VERDICTS = ['all', 'check', 'maybe', 'skip'];
-const CHINGELTEI_EXTRA = 300000;
+const RENO = 15000000;
+const CHECK_YEARS = 9, MAYBE_YEARS = 10.5; // payback limits for "Check first" and "Maybe"
 
 const store = {
   get(k, d) { try { return localStorage.getItem(k) ?? d; } catch { return d; } },
@@ -65,9 +68,10 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const state = {
   lang: store.get('lang', 'en'), theme: store.get('theme', 'dark'),
   verdict: 'all', rooms: 'all', dist: 'all', minSize: 0, maxPrice: null, sort: 'payback',
-  rent: 1300000, rent2: 1800000, reno: 15000000, open: null
+  rentAdj: 0, reno: RENO, open: null
 };
 let data = { updated: '', listings: [] };
+let rents = null; // data/rents.json: middle asking rents by rooms, district, size and area
 let adDates = []; // [date in days, ad id] points, newest first: ad ids go up steadily over time
 
 // About how many days an ad has been up, worked out from its id. null when we cannot tell.
@@ -90,12 +94,33 @@ const round = (x, d = 2) => Math.round(x * 10 ** d) / 10 ** d;
 const money = m => state.lang === 'mn' ? `${round(m, 1)} сая ₮` : `₮${round(m, 1)}M`;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-function compute(l) {
-  const two = l.rooms === 2;
-  const rent = (two ? state.rent2 : state.rent) + (l.district === 'ch' ? CHINGELTEI_EXTRA : 0);
+// Usual monthly rent for a home: the middle rent of its district and size, times how its area compares.
+// `from` says how good the match is: 'area', 'district', or 'none' when there are no rent ads there.
+function usualRent(l) {
+  const r = l.rooms || 1;
+  if (!rents) return { rent: r === 2 ? 1700000 : 1300000, from: 'none' };
+  const own = rents.base[r + l.district];
+  // Outer districts have no rent ads: use the cheapest district.
+  const base = own ?? Object.entries(rents.base).filter(([k]) => k.startsWith(String(r))).map(([, v]) => v).sort((a, b) => a[0] - b[0])[0];
+  const mid = (l.size && base[1 + rents.bands[r].findIndex(b => l.size < b)]) || base[0];
+  const area = own && rents.areas[`${r}${l.district}|${l.rentArea || l.area}`];
+  return { rent: Math.round(mid * (area ? area[0] : 1) * 20) * 50000, from: !own ? 'none' : area ? 'area' : 'district' };
+}
+
+function compute(l, adj = state.rentAdj, reno = state.reno) {
+  const rent = usualRent(l).rent * (1 + adj / 100);
   const profit = rent * 0.9 - 100000;
-  const cost = l.price + (l.needsRenovation ? state.reno * (two ? 4 / 3 : 1) : 0);
-  return { profit, payback: profit > 0 ? cost / (profit * 12) : Infinity, ppm: l.size ? l.price / l.size : Infinity };
+  const cost = l.price + (l.needsRenovation ? reno * (l.rooms === 2 ? 4 / 3 : 1) : 0);
+  return { rent, profit, payback: profit > 0 ? cost / (profit * 12) : Infinity, ppm: l.size ? l.price / l.size : Infinity };
+}
+
+// The verdict follows the payback at usual rents, so it stays right when rents change.
+// Homes with an open question (not finished, half-basement, no rent ads) are "maybe" at best.
+function verdict(l) {
+  const c = compute(l, 0, RENO), two = l.rooms === 2;
+  const unsure = /not finished/i.test(l.condition) || /basement/i.test(l.note) || usualRent(l).from === 'none';
+  if (c.payback <= CHECK_YEARS && !unsure && (two || c.ppm <= 3.9e6)) return 'check';
+  return c.payback <= MAYBE_YEARS ? 'maybe' : 'skip';
 }
 
 function labels(l, t) {
@@ -107,6 +132,7 @@ function labels(l, t) {
     district: DISTRICTS[l.district]?.[state.lang] ?? '',
     ppm: isFinite(c.ppm) ? `${money(c.ppm / 1e6)} / m²` : '',
     payback: isFinite(c.payback) ? `${round(c.payback, 1)} ${t.yrs}` : '—',
+    rent: `${money(c.rent / 1e6)} ${t.mo}`,
     profit: c.profit > 0 ? `${money(c.profit / 1e6)} ${t.mo}` : '—',
     // Bar fills as payback gets shorter: 6 years or less is full, 20 years or more is nearly empty.
     bar: isFinite(c.payback) ? Math.max(6, Math.min(100, (20 - c.payback) / 14 * 100)) : 6
@@ -140,7 +166,8 @@ function cardHtml(l, t, i) {
     <div class="meter">
       <div class="row"><span>${esc(t.payback)}</span><strong>${esc(x.payback)}</strong></div>
       <div class="track"><div class="fill ${esc(l.verdict)}" style="width:${x.bar}%"></div></div>
-      <div>${esc(t.profit)} <strong>${esc(x.profit)}</strong></div>
+      <div>${esc(t.likelyRent)} <strong data-n="rent">${esc(x.rent)}</strong></div>
+      <div>${esc(t.profit)} <strong data-n="profit">${esc(x.profit)}</strong></div>
     </div>
     <div class="actions">
       ${l.map ? `<a class="btn solid" href="${esc(l.map)}" target="_blank" rel="noopener">${PIN}${esc(t.map)}</a>` : ''}
@@ -197,9 +224,8 @@ function renderControls() {
 }
 
 function renderCalc() {
-  $('rent-label').textContent = money(state.rent / 1e6);
+  $('rent-label').textContent = state.rentAdj ? `${state.rentAdj > 0 ? '+' : '−'}${Math.abs(state.rentAdj)}%` : T[state.lang].rentUsual;
   $('reno-label').textContent = money(state.reno / 1e6);
-  $('rent2-label').textContent = money(state.rent2 / 1e6);
   $('max-label').textContent = money(state.maxPrice);
 }
 
@@ -233,7 +259,8 @@ function updateNumbers() {
     list.forEach((l, i) => {
       const x = labels(l, t), card = cards[i];
       card.querySelector('.meter .row strong').textContent = x.payback;
-      card.querySelector('.meter > div:last-child strong').textContent = x.profit;
+      card.querySelector('[data-n="rent"]').textContent = x.rent;
+      card.querySelector('[data-n="profit"]').textContent = x.profit;
       card.querySelector('.fill').style.width = x.bar + '%';
     });
     renderCalc();
@@ -253,6 +280,8 @@ function fillSheet() {
   $('sh-badge').textContent = t[l.verdict];
   $('sh-price').textContent = x.price;
   $('sh-area').textContent = [x.size, x.district, l.area].filter(Boolean).join(' · ');
+  $('sh-rent').textContent = x.rent;
+  $('sh-rentsub').textContent = t.rentSub[usualRent(l).from];
   $('sh-profit').textContent = x.profit;
   $('sh-payback').textContent = x.payback;
   $('sh-ppm').textContent = x.ppm || '—';
@@ -281,8 +310,7 @@ function bind() {
   $('f-size').addEventListener('change', e => { state.minSize = Number(e.target.value); renderCards(); });
   $('f-sort').addEventListener('change', e => { state.sort = e.target.value; renderCards(); });
   $('f-max').addEventListener('input', e => { state.maxPrice = Number(e.target.value); renderCards(); });
-  $('c-rent').addEventListener('input', e => { state.rent = Number(e.target.value) || 0; updateNumbers(); });
-  $('c-rent2').addEventListener('input', e => { state.rent2 = Number(e.target.value) || 0; updateNumbers(); });
+  $('c-rent').addEventListener('input', e => { state.rentAdj = Number(e.target.value) || 0; updateNumbers(); });
   $('rooms').addEventListener('click', e => { const b = e.target.closest('[data-rooms]'); if (b) { state.rooms = b.dataset.rooms; renderControls(); renderCards(); } });
   $('c-reno').addEventListener('input', e => { state.reno = Number(e.target.value) || 0; updateNumbers(); });
   $('grid').addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openSheet(b.dataset.open); });
@@ -305,6 +333,8 @@ async function init() {
     console.error('Could not load listings', err);
   }
   await loadInsights();
+  try { rents = await loadJson('data/rents.json'); } catch (err) { console.error('Could not load rents', err); }
+  data.listings.forEach(l => { l.verdict = verdict(l); });
   const prices = data.listings.map(l => l.price / 1e6);
   const lo = Math.floor(Math.min(...prices, 100) / 5) * 5, hi = Math.ceil(Math.max(...prices, 100) / 5) * 5;
   const slider = $('f-max');

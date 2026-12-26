@@ -6,6 +6,7 @@
 - listings.json: homes whose ad is gone are removed; price changes and renewal dates are saved.
 - sold.json:     removed homes, with dates and prices, so sale speed can be measured.
 - market.json:   one snapshot of the whole 1- and 2-room market per day.
+- rents.json:    middle asking rents by district, size and area, from that night's rent ads.
 - calibration.json: one more (date, highest ad id) point.
 
 Why an ad is gone:
@@ -92,6 +93,11 @@ def apply(scan, listings, sold, points):
     return keep, sold, points
 
 
+def good_rents(r):
+    """Only trust a complete reading of the rent ads; otherwise the website keeps the last good one."""
+    return bool(r) and r["expected"] >= 1000 and r["read"] >= 0.9 * r["expected"] and len(r["base"]) >= 10
+
+
 def main(path):
     scan = json.loads(pathlib.Path(path).read_text("utf-8"))
     doc, cal = load("listings.json"), load("calibration.json")
@@ -108,6 +114,10 @@ def main(path):
     save("sold.json", {"homes": sold})
     save("market.json", market)
     save("calibration.json", cal)
+    if good_rents(scan.get("rents")):
+        save("rents.json", {"date": scan["date"], **scan["rents"]})
+    else:
+        print("rent ads not read completely: keeping the last rents")
     new = sold[len(sold) - (before - len(keep)):]
     print(f"{before} homes checked, {len(new)} taken off, {len(scan['prices'])} price changes, {len(scan['unknown'])} unclear")
     for r in new:
