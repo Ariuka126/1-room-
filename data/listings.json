@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "listings": [
   {
    "id": "10983993",
@@ -17,7 +17,7 @@
    "note": "Newest and best area but little renovation upside. Similar 1-rooms nearby rent for about 1.6M. Seller says no agents.",
    "map": "https://www.google.com/maps/search/?api=1&query=City+View+khotkhon+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-27",
+   "renewed": "2026-12-28",
    "rentArea": "10-р хороо"
   },
   {
@@ -188,7 +188,7 @@
    "note": "Fair price per m2 in a khotkhon.",
    "map": "https://www.google.com/maps/search/?api=1&query=Family+Residence+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-22",
+   "renewed": "2026-12-21",
    "rentArea": "37-р хороо"
   },
   {
@@ -249,25 +249,6 @@
    "rentArea": "33-р хороо"
   },
   {
-   "id": "10826880",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-21",
-   "link": "https://www.unegui.mn/adv/10826880_kh-apartment-khotkhond-1-oroo-bair-zarna/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/76/14/76141829d8c6577c453d7135c6503e7d.webp",
-   "district": "bz",
-   "area": "Kh-Apartment",
-   "price": 142000000,
-   "size": 30.0,
-   "condition": "Not checked",
-   "needsRenovation": true,
-   "verdict": "skip",
-   "note": "Expensive per m2 for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Kh+Apartment+Bayanzurkh+Ulaanbaatar",
-   "rooms": 1,
-   "renewed": "2026-12-21",
-   "rentArea": "39-р хороо"
-  },
-  {
    "id": "10951824",
    "source": "unegui.mn",
    "dateFound": "2026-12-21",
@@ -302,7 +283,7 @@
    "note": "Compare with the cheaper 40 m2 one in the same khoroolol.",
    "map": "https://www.google.com/maps/search/?api=1&query=16th+khoroolol+Bayanzurkh+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-22",
+   "renewed": "2026-12-21",
    "rentArea": "16-р хороолол"
   },
   {
@@ -340,7 +321,7 @@
    "note": "Price too high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=25th+khoroo+Bayangol+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-23",
+   "renewed": "2026-12-27",
    "rentArea": "25-р эмийн сан"
   },
   {
@@ -417,7 +398,7 @@
    "note": "Size not in the title.",
    "map": "https://www.google.com/maps/search/?api=1&query=Moskva+khoroolol+Ulaanbaatar",
    "rooms": 1,
-   "renewed": "2026-12-25",
+   "renewed": "2026-12-28",
    "rentArea": "29-р хороо"
   },
   {
@@ -510,7 +491,7 @@
    "verdict": "maybe",
    "note": "Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D0%BA%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10674795",
@@ -546,25 +527,7 @@
    "verdict": "skip",
    "note": "Building not finished yet, so no rent until it is handed over. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
-  },
-  {
-   "id": "10978074",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-21",
-   "link": "https://www.unegui.mn/adv/10978074_khud-21-r-khoroo-shurt-khotkhond-shine-2-oroo-oron-suuts-khudaldana/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/69/1f/691fcb92fc84c253edf41790b2da25ce.webp",
-   "district": "ku",
-   "area": "21-р хороо",
-   "price": 131000000,
-   "size": 42,
-   "rooms": 2,
-   "condition": "New (2026)",
-   "needsRenovation": false,
-   "verdict": "check",
-   "note": "Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-21"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10956565",
@@ -746,7 +709,7 @@
    "verdict": "maybe",
    "note": "Price came down from 160M to 155M. Low price per m² for a 2-room. Old building (2000); check heating, pipes and papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26",
+   "renewed": "2026-12-25",
    "firstPrice": 160000000
   },
   {
@@ -820,7 +783,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=9-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10962146",
@@ -838,7 +801,7 @@
    "verdict": "skip",
    "note": "Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=3-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-27"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10685817",
@@ -856,7 +819,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10982696",
@@ -874,7 +837,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=120%20%D0%BC%D1%8F%D0%BD%D0%B3%D0%B0%D1%82%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10984019",
@@ -892,7 +855,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10807512",
@@ -910,7 +873,7 @@
    "verdict": "maybe",
    "note": "Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=5-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10984000",
@@ -928,7 +891,7 @@
    "verdict": "skip",
    "note": "Building not finished yet, so no rent until it is handed over.",
    "map": "https://www.google.com/maps/search/?api=1&query=9-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10983987",
@@ -965,7 +928,7 @@
    "verdict": "check",
    "note": "Seller says it is already renovated. Small for a 2-room; may rent closer to a 1-room price.",
    "map": "https://www.google.com/maps/search/?api=1&query=Viva%20city%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-22",
+   "renewed": "2026-12-21",
    "rentArea": "Viva city"
   },
   {
@@ -984,7 +947,7 @@
    "verdict": "skip",
    "note": "Ground floor.",
    "map": "https://www.google.com/maps/search/?api=1&query=5-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10983909",
@@ -1002,7 +965,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10983894",
@@ -1020,7 +983,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10983833",
@@ -1038,7 +1001,7 @@
    "verdict": "maybe",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=31-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10880964",
@@ -1056,7 +1019,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=30-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10983736",
@@ -1074,7 +1037,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=25-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-21"
   },
   {
    "id": "10983737",
@@ -1120,7 +1083,7 @@
    "photo": "https://cdn1.unegui.mn/media/cache1/67/28/6728134de8d70b5809556a19285515e6.webp",
    "district": "bz",
    "area": "Улаанхуаран",
-   "price": 173000000,
+   "price": 170000000,
    "size": 39,
    "rooms": 2,
    "condition": "New (2020)",
@@ -1128,7 +1091,8 @@
    "verdict": "maybe",
    "note": "High price per m². Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A3%D0%BB%D0%B0%D0%B0%D0%BD%D1%85%D1%83%D0%B0%D1%80%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-24",
+   "firstPrice": 173000000
   },
   {
    "id": "10890148",
@@ -1236,7 +1200,7 @@
    "verdict": "skip",
    "note": "Old building (1990); check heating, pipes and papers. Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=4-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-21"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10847350",
@@ -1308,7 +1272,7 @@
    "verdict": "skip",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=14-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10910595",
@@ -1474,24 +1438,6 @@
    "renewed": "2026-12-27"
   },
   {
-   "id": "10937661",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-21",
-   "link": "https://www.unegui.mn/adv/10937661_bgd-4-r-khoroolol-ekh-nialkhsyn-chankh-ard-50-53mkv-2-oroo-oron-suuts/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/fb/99/fb99a66a6310b54afa441147f6cb5be3.webp",
-   "district": "bg",
-   "area": "Эх нялхас эмнэлэг",
-   "price": 190000000,
-   "size": 51,
-   "rooms": 2,
-   "condition": "2013 building, needs work",
-   "needsRenovation": true,
-   "verdict": "skip",
-   "note": "Top floor; check the roof.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%AD%D1%85%20%D0%BD%D1%8F%D0%BB%D1%85%D0%B0%D1%81%20%D1%8D%D0%BC%D0%BD%D1%8D%D0%BB%D1%8D%D0%B3%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-27"
-  },
-  {
    "id": "10693460",
    "source": "unegui.mn",
    "dateFound": "2026-12-21",
@@ -1507,7 +1453,7 @@
    "verdict": "maybe",
    "note": "Seller says it is already renovated. Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A2%D3%A9%D0%BC%D3%A9%D1%80%20%D0%B7%D0%B0%D0%BC%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-21"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10969867",
@@ -1616,24 +1562,6 @@
    "note": "Advertised as a 1-room converted to 2 rooms; ask for the change papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=9-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar",
    "renewed": "2026-12-26"
-  },
-  {
-   "id": "10976462",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-22",
-   "link": "https://www.unegui.mn/adv/10976462_khos-dal-khotkhond-1-oroo-khudaldana/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/14/d4/14d44def650ed45316c2a0d962bc1971.webp",
-   "district": "ku",
-   "area": "3-р хороо",
-   "price": 152130000,
-   "size": 27.66,
-   "rooms": 1,
-   "condition": "New (2024)",
-   "needsRenovation": false,
-   "verdict": "skip",
-   "note": "High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=3-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-24"
   },
   {
    "id": "10493388",
@@ -1777,7 +1705,7 @@
    "verdict": "skip",
    "note": "High price per m². Ground floor.",
    "map": "https://www.google.com/maps/search/?api=1&query=6-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-16"
+   "renewed": "2026-12-14"
   },
   {
    "id": "10985932",
@@ -1885,7 +1813,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10909924",
@@ -1903,7 +1831,7 @@
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10872621",
@@ -1921,7 +1849,7 @@
    "verdict": "maybe",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=1-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-22"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10724319",
@@ -1975,7 +1903,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as ad 10980478. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10975655",
@@ -1993,7 +1921,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10947709",
@@ -2011,7 +1939,7 @@
    "verdict": "maybe",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A7%D1%83%D0%BB%D1%83%D1%83%D0%BD%20%D0%BE%D0%B2%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10801177",
@@ -2029,7 +1957,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10912207",
@@ -2065,7 +1993,7 @@
    "verdict": "skip",
    "note": "Similar home in the same building for 195M. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26",
+   "renewed": "2026-12-28",
    "firstPrice": 200000000,
    "rentArea": "River stone"
   },
@@ -2176,7 +2104,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as ad 10971320. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10955364",
@@ -2194,7 +2122,7 @@
    "verdict": "maybe",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=23-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10909286",
@@ -2212,7 +2140,7 @@
    "verdict": "maybe",
    "note": "Building not finished yet, so no rent until it is handed over.",
    "map": "https://www.google.com/maps/search/?api=1&query=25-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-23"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10985552",
@@ -2249,26 +2177,6 @@
    "note": "Building not finished yet, so no rent until it is handed over. Low price per m² for a 2-room.",
    "map": "https://www.google.com/maps/search/?api=1&query=8-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
    "renewed": "2026-12-22"
-  },
-  {
-   "id": "10985509",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-22",
-   "link": "https://www.unegui.mn/adv/10985509_khan-uul-duureg-4-r-khoroo-viva-city-khotkhond-mansardtai-bair-zarna/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/65/81/6581b543ad96e12fdca682d56ed753f2.webp",
-   "district": "ku",
-   "area": "Viva city",
-   "price": 105000000,
-   "size": 30,
-   "rooms": 1,
-   "condition": "2013 building, needs work",
-   "needsRenovation": true,
-   "verdict": "maybe",
-   "note": "Low price per m². Top floor; check the roof.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Viva%20city%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-22",
-   "firstPrice": 108000000,
-   "rentArea": "Viva city"
   },
   {
    "id": "10838255",
@@ -2612,7 +2520,7 @@
    "verdict": "check",
    "note": "The ad gives both 2012 and 2022 as the building year; ask which is right. Low price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-24"
+   "renewed": "2026-12-27"
   },
   {
    "id": "10908711",
@@ -2666,7 +2574,7 @@
    "verdict": "skip",
    "note": "Old building (1990); check heating, pipes and papers. Seller says it is already renovated.",
    "map": "https://www.google.com/maps/search/?api=1&query=20-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10985210",
@@ -2867,24 +2775,6 @@
    "renewed": "2026-12-23"
   },
   {
-   "id": "10714135",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-23",
-   "link": "https://www.unegui.mn/adv/10714135_dalgoon-nuurt-1-oroo-shine-bair-34-53mkv/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/d0/93/d093bb1b6a184d861815e501c9a2956e.webp",
-   "district": "sb",
-   "area": "Дөлгөөн нуур",
-   "price": 145030000,
-   "size": 34.53,
-   "rooms": 1,
-   "condition": "New (2026)",
-   "needsRenovation": false,
-   "verdict": "skip",
-   "note": "Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-27"
-  },
-  {
    "id": "10985617",
    "source": "unegui.mn",
    "dateFound": "2026-12-23",
@@ -2972,7 +2862,7 @@
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Not finished yet; check the builder and the hand-over date.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10427374",
@@ -3134,24 +3024,6 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=14-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-23"
-  },
-  {
-   "id": "10772163",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-23",
-   "link": "https://www.unegui.mn/adv/10772163_nisekh-sport-tsogtsolboryn-khazhuud-buiant-ukhaa-tauer/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/a4/ff/a4ff210871dc43f03055cb36c37c5c9d.webp",
-   "district": "ku",
-   "area": "21-р хороо",
-   "price": 170000000,
-   "size": 47,
-   "rooms": 2,
-   "condition": "New (2025)",
-   "needsRenovation": false,
-   "verdict": "maybe",
-   "note": "Top floor; check the roof.",
-   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
    "renewed": "2026-12-23"
   },
   {
@@ -3422,7 +3294,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. You take over an order contract, so ask about the title papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%80%D0%BE%D1%81%203-%D1%80%20%D1%81%D1%83%D1%80%D0%B3%D1%83%D1%83%D0%BB%D0%B8%D0%B9%D0%BD%20%D0%BE%D0%B9%D1%80%D0%BE%D0%BB%D1%86%D0%BE%D0%BE%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10909727",
@@ -3440,7 +3312,7 @@
    "verdict": "skip",
    "note": "Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10831318",
@@ -3577,7 +3449,7 @@
    "photo": "https://cdn1.unegui.mn/media/cache1/24/28/2428e9192f541880c87068f1996f2789.webp",
    "district": "bz",
    "area": "39-р хороо",
-   "price": 165000000,
+   "price": 160000000,
    "size": 45.71,
    "rooms": 2,
    "condition": "New (2020)",
@@ -3585,7 +3457,8 @@
    "verdict": "maybe",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=39-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-23"
+   "renewed": "2026-12-23",
+   "firstPrice": 165000000
   },
   {
    "id": "10987928",
@@ -3657,7 +3530,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Old measure is 29 m²; check the size on the certificate.",
    "map": "https://www.google.com/maps/search/?api=1&query=20-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10979021",
@@ -3675,25 +3548,7 @@
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A7%D1%83%D0%BB%D1%83%D1%83%D0%BD%20%D0%BE%D0%B2%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
-  },
-  {
-   "id": "10962544",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-23",
-   "link": "https://www.unegui.mn/adv/10962544_bgd-11-r-khoroo-ekh-nialkhsyn-khoino-50-53mkv-2-oroo-oron-suuts/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/fe/13/fe13b6a709f6703fd84d60e910081c4c.webp",
-   "district": "bg",
-   "area": "Эх нялхас эмнэлэг",
-   "price": 190000000,
-   "size": 50.53,
-   "rooms": 2,
-   "condition": "2013 building, needs work",
-   "needsRenovation": true,
-   "verdict": "skip",
-   "note": "Top floor; check the roof.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%AD%D1%85%20%D0%BD%D1%8F%D0%BB%D1%85%D0%B0%D1%81%20%D1%8D%D0%BC%D0%BD%D1%8D%D0%BB%D1%8D%D0%B3%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10962532",
@@ -3711,26 +3566,8 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=15-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26",
+   "renewed": "2026-12-28",
    "firstPrice": 138000000
-  },
-  {
-   "id": "10961051",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-23",
-   "link": "https://www.unegui.mn/adv/10961051_khud-nisekh-tsagaan-khaalga-khotkhond-51-07mkv-2-oroo-oron-suuts/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/2d/30/2d30054ef8dba125ef7380d5a1e954e9.webp",
-   "district": "ku",
-   "area": "25-р хороо",
-   "price": 158320000,
-   "size": 51.07,
-   "rooms": 2,
-   "condition": "New, not finished",
-   "needsRenovation": false,
-   "verdict": "maybe",
-   "note": "Not finished yet; check the builder and the hand-over date. You take over an order contract, so ask about the title papers.",
-   "map": "https://www.google.com/maps/search/?api=1&query=25-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
   },
   {
    "id": "10958314",
@@ -3748,7 +3585,7 @@
    "verdict": "maybe",
    "note": "Low price per m². Old building (2000); check heating, pipes and papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10909271",
@@ -3766,7 +3603,7 @@
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Not finished yet; check the builder and the hand-over date.",
    "map": "https://www.google.com/maps/search/?api=1&query=25-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10899459",
@@ -3784,7 +3621,7 @@
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BB%D1%8B%D0%BD%20%D0%98%D0%BC%D0%B0%D1%80%D1%82%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10867885",
@@ -3802,7 +3639,7 @@
    "verdict": "skip",
    "note": "19 m² is the old measure; check the real size. Old building (1989); check heating, pipes and papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B0%D0%BD%D1%81%D0%B0%D1%80%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10086731",
@@ -3983,7 +3820,7 @@
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10987678",
@@ -3993,7 +3830,7 @@
    "photo": "https://cdn1.unegui.mn/media/cache1/40/0c/400cdf34882784a59a28ee7b56e90312.webp",
    "district": "bz",
    "area": "42-р хороо",
-   "price": 196000000,
+   "price": 190000000,
    "size": 52.79,
    "rooms": 2,
    "condition": "New (2024)",
@@ -4003,24 +3840,6 @@
    "map": "https://www.google.com/maps/search/?api=1&query=42-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
    "renewed": "2026-12-23",
    "firstPrice": 199000000
-  },
-  {
-   "id": "10987657",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-23",
-   "link": "https://www.unegui.mn/adv/10987657_bzd38-khoroo-45-mkv-2-oroo-bair-khudaldana/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/f5/2f/f52f38c3ba1070b5e46eb6e79100cd94.webp",
-   "district": "bz",
-   "area": "39-р хороо",
-   "price": 175000000,
-   "size": 45,
-   "rooms": 2,
-   "condition": "New (2025)",
-   "needsRenovation": false,
-   "verdict": "maybe",
-   "note": "Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=39-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-23"
   },
   {
    "id": "10965956",
@@ -4057,7 +3876,7 @@
    "verdict": "skip",
    "note": "Seller says it needs renovation. Low price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A3%D0%BB%D0%B0%D0%B0%D0%BD%D1%85%D1%83%D0%B0%D1%80%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-23"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10979019",
@@ -4185,24 +4004,6 @@
    "renewed": "2026-12-24"
   },
   {
-   "id": "10989563",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-24",
-   "link": "https://www.unegui.mn/adv/10989563_nisekhed-41-19mk-2-oroo/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/d8/7f/d87f2bc1cdd7e0f874d6a57bafc77396.webp",
-   "district": "ku",
-   "area": "10-р хороо",
-   "price": 123000000,
-   "size": 41.19,
-   "rooms": 2,
-   "condition": "2011 building, needs work",
-   "needsRenovation": true,
-   "verdict": "check",
-   "note": "Low price per m². Top floor; check the roof.",
-   "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
-  },
-  {
    "id": "10774299",
    "source": "unegui.mn",
    "dateFound": "2026-12-24",
@@ -4236,7 +4037,7 @@
    "verdict": "maybe",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-24"
+   "renewed": "2026-12-23"
   },
   {
    "id": "10990308",
@@ -4291,42 +4092,6 @@
    "note": "Good price for the rent it can bring.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
    "renewed": "2026-12-24"
-  },
-  {
-   "id": "10965198",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-24",
-   "link": "https://www.unegui.mn/adv/10965198_irgenii-nisekhiin-ard-virtue-villa-2-oroo-khudaldana/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/b1/36/b136c7bcfb8e948c4b062ea50e9ac871.webp",
-   "district": "ku",
-   "area": "Нисэх",
-   "price": 138000000,
-   "size": 41.23,
-   "rooms": 2,
-   "condition": "New (2026)",
-   "needsRenovation": false,
-   "verdict": "check",
-   "note": "Good price for the rent it can bring.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-24"
-  },
-  {
-   "id": "10892148",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-24",
-   "link": "https://www.unegui.mn/adv/10892148_bzd-ulaankhuaran-avtabusny-buudlyn-khoino-30mkv-1-oroo-oron-suuts-khudaldana/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/60/cf/60cf35ffdb6882f120c99a14f1cb791f.webp",
-   "district": "bz",
-   "area": "Улаанхуаран",
-   "price": 125000000,
-   "size": 30,
-   "rooms": 1,
-   "condition": "2015 building, needs work",
-   "needsRenovation": true,
-   "verdict": "skip",
-   "note": "Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A3%D0%BB%D0%B0%D0%B0%D0%BD%D1%85%D1%83%D0%B0%D1%80%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-25"
   },
   {
    "id": "10755902",
@@ -4596,7 +4361,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A3%D0%BB%D0%B0%D0%B0%D0%BD%D1%85%D1%83%D0%B0%D1%80%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-24"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10990287",
@@ -4686,7 +4451,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-27"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10854405",
@@ -4704,7 +4469,7 @@
    "verdict": "maybe",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A2%D1%8D%D0%BD%D0%B3%D0%B8%D1%81%20%D0%BA%D0%B8%D0%BD%D0%BE%20%D1%82%D0%B5%D0%B0%D1%82%D1%80%20Chingeltei%20Ulaanbaatar",
-   "renewed": "2026-12-24"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10936515",
@@ -4722,7 +4487,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%A2%D0%9C%D0%A1%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-24"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10804757",
@@ -4740,7 +4505,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. 19 m² is the old measure; check the real size. Old building (1988); check heating, pipes and papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B0%D0%BD%D1%81%D0%B0%D1%80%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-24"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10849627",
@@ -4758,7 +4523,7 @@
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=100%20%D0%B0%D0%B9%D0%BB%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10889249",
@@ -4794,7 +4559,7 @@
    "verdict": "maybe",
    "note": "Top floor; check the roof. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A2%D1%8D%D0%BD%D0%B3%D0%B8%D1%81%20%D0%BA%D0%B8%D0%BD%D0%BE%20%D1%82%D0%B5%D0%B0%D1%82%D1%80%20Chingeltei%20Ulaanbaatar",
-   "renewed": "2026-12-24"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10907557",
@@ -4812,7 +4577,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Top floor; check the roof. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-27",
+   "renewed": "2026-12-28",
    "rentArea": "River stone"
   },
   {
@@ -4831,7 +4596,7 @@
    "verdict": "skip",
    "note": "Low price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-27"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10990163",
@@ -4957,7 +4722,7 @@
    "verdict": "skip",
    "note": "Top floor; check the roof. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10990072",
@@ -5144,17 +4909,17 @@
    "source": "unegui.mn",
    "dateFound": "2026-12-24",
    "link": "https://www.unegui.mn/adv/10668480_chd-kompiuter-landyn-khoino-55-r-bairand-49m-kv-2-oroo-oron-suuts-zarna/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/e9/7a/e97afcc9a95fc94d314717acbae25c4a.webp",
-   "district": "ku",
-   "area": "Нисэх",
-   "price": 130000000,
-   "size": 43.55,
+   "photo": "https://cdn1.unegui.mn/media/cache1/3b/9a/3b9ae00496a6e4280e96bf3f4ea78fa1.webp",
+   "district": "sb",
+   "area": "Дөлгөөн нуур",
+   "price": 235000000,
+   "size": 36.7,
    "rooms": 2,
-   "condition": "New (2023), needs work",
-   "needsRenovation": true,
-   "verdict": "maybe",
-   "note": "Low price per m². New building, but the seller says it needs renovation.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
+   "condition": "New (2024)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "The seller now uses this ad for a different home. High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
    "renewed": "2026-12-24"
   },
   {
@@ -5300,25 +5065,7 @@
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-27"
-  },
-  {
-   "id": "10986136",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-24",
-   "link": "https://www.unegui.mn/adv/10986136_bzd-zhukov-one-family-khotkhond-36-6mkv-2-oroo-oron-suuts/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/89/86/898694539dd3d82c3e8579fab72e1788.webp",
-   "district": "bz",
-   "area": "15-р хороолол",
-   "price": 159000000,
-   "size": 36.6,
-   "rooms": 2,
-   "condition": "New (2022)",
-   "needsRenovation": false,
-   "verdict": "maybe",
-   "note": "Looks like the same home as another ad on this list. High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=15-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-27"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10983866",
@@ -5426,7 +5173,7 @@
    "verdict": "skip",
    "note": "Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=4-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10992004",
@@ -5462,7 +5209,7 @@
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10462679",
@@ -5588,7 +5335,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Top floor; check the roof. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10993074",
@@ -5634,7 +5381,7 @@
    "photo": "https://cdn1.unegui.mn/media/cache1/65/3a/653a9251622006ec186c99d7113f6eaa.webp",
    "district": "sh",
    "area": "21-р хороолол",
-   "price": 112000000,
+   "price": 108000000,
    "size": 28.8,
    "rooms": 1,
    "condition": "2013 building, needs work",
@@ -5642,7 +5389,8 @@
    "verdict": "maybe",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28",
+   "firstPrice": 112000000
   },
   {
    "id": "10835517",
@@ -5660,7 +5408,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=3%2C%204%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10938530",
@@ -5696,7 +5444,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-27"
+   "renewed": "2026-12-28"
   },
   {
    "id": "9715419",
@@ -5768,7 +5516,7 @@
    "verdict": "skip",
    "note": "Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10971665",
@@ -5786,7 +5534,7 @@
    "verdict": "maybe",
    "note": "Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BC%D0%B3%D0%B0%D0%BB%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10993033",
@@ -5822,7 +5570,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10953110",
@@ -5843,24 +5591,6 @@
    "renewed": "2026-12-26"
   },
   {
-   "id": "10992987",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-26",
-   "link": "https://www.unegui.mn/adv/10992987_saiaan-khoroolold-37-89mkv-2-oroo-bair-zarna/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/4e/60/4e6033461f9bc13d24edebf18fe52a73.webp",
-   "district": "sb",
-   "area": "11-р хороолол",
-   "price": 159000000,
-   "size": 37.89,
-   "rooms": 2,
-   "condition": "New (2026)",
-   "needsRenovation": false,
-   "verdict": "maybe",
-   "note": "High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Sukhbaatar%20Ulaanbaatar",
-   "renewed": "2026-12-26"
-  },
-  {
    "id": "9227365",
    "source": "unegui.mn",
    "dateFound": "2026-12-26",
@@ -5876,7 +5606,7 @@
    "verdict": "skip",
    "note": "Sold through instalments (leasing); ask about the terms. Not finished yet; check the builder and the hand-over date.",
    "map": "https://www.google.com/maps/search/?api=1&query=22-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10989382",
@@ -5894,7 +5624,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10434405",
@@ -6002,7 +5732,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-27"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10946233",
@@ -6038,25 +5768,7 @@
    "verdict": "maybe",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=19-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-27"
-  },
-  {
-   "id": "10961914",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-26",
-   "link": "https://www.unegui.mn/adv/10961914_family-villas-apartment-2-oroo-35-91-mkv-bair/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/f8/ec/f8ec2a9161870b48f5375052d7bebb64.webp",
-   "district": "ku",
-   "area": "16-р хороо",
-   "price": 102340000,
-   "size": 35.91,
-   "rooms": 1,
-   "condition": "New, not finished",
-   "needsRenovation": false,
-   "verdict": "maybe",
-   "note": "Not finished yet; check the builder and the hand-over date. Low price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10992908",
@@ -6128,7 +5840,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10910356",
@@ -6146,7 +5858,7 @@
    "verdict": "skip",
    "note": "The title says 1 room but the link says 2; ask the seller. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A2%D1%8D%D0%BD%D0%B3%D0%B8%D1%81%20%D0%BA%D0%B8%D0%BD%D0%BE%20%D1%82%D0%B5%D0%B0%D1%82%D1%80%20Chingeltei%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10919386",
@@ -6164,7 +5876,7 @@
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10992833",
@@ -6174,7 +5886,7 @@
    "photo": "https://cdn1.unegui.mn/media/cache1/e8/56/e8566acf0eb0420e22db7a2a903c8771.webp",
    "district": "bg",
    "area": "3-р хороо",
-   "price": 140000000,
+   "price": 137000000,
    "size": 21,
    "rooms": 1,
    "condition": "Renovated, 2008 building",
@@ -6182,7 +5894,8 @@
    "verdict": "skip",
    "note": "Seller says it is already renovated. Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=3-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-26",
+   "firstPrice": 140000000
   },
   {
    "id": "10874190",
@@ -6210,7 +5923,7 @@
    "photo": "https://cdn1.unegui.mn/media/cache1/3e/94/3e94f81c4edc418762b264c4a3dcd9eb.webp",
    "district": "ku",
    "area": "Яармаг",
-   "price": 173500000,
+   "price": 167500000,
    "size": 57.76,
    "rooms": 2,
    "condition": "New, not finished",
@@ -6218,7 +5931,8 @@
    "verdict": "maybe",
    "note": "The ad gives floor 16 of 10; ask which floor it is. Not finished yet; check the builder and the hand-over date.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28",
+   "firstPrice": 173500000
   },
   {
    "id": "10992778",
@@ -6326,7 +6040,7 @@
    "verdict": "skip",
    "note": "Price includes a warm parking space. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10992688",
@@ -6344,7 +6058,7 @@
    "verdict": "maybe",
    "note": "Far from the city centre, so rent may be well below the assumed amount. Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=2-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Nalaikh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10992677",
@@ -6362,7 +6076,7 @@
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Seller is interested in barter. Old building (1992); check heating, pipes and papers.",
    "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10992649",
@@ -6380,7 +6094,7 @@
    "verdict": "check",
    "note": "The link text calls it a 1-room that can become a 2-room; check the layout. Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%80%D0%B1%D0%B8%D1%82%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10953259",
@@ -6398,7 +6112,7 @@
    "verdict": "skip",
    "note": "Ground floor.",
    "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10864066",
@@ -6416,7 +6130,7 @@
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=23-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10924763",
@@ -6434,7 +6148,7 @@
    "verdict": "check",
    "note": "Old building (2003); check heating, pipes and papers. Low price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=8-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10992584",
@@ -6452,7 +6166,7 @@
    "verdict": "skip",
    "note": "Old building (1990); check heating, pipes and papers. Small for a 2-room; may rent closer to a 1-room price.",
    "map": "https://www.google.com/maps/search/?api=1&query=14-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10986126",
@@ -6470,7 +6184,7 @@
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=29-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-27"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10992561",
@@ -6488,7 +6202,7 @@
    "verdict": "skip",
    "note": "Old building (1989); check heating, pipes and papers. Top floor; check the roof.",
    "map": "https://www.google.com/maps/search/?api=1&query=40-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10943964",
@@ -6524,7 +6238,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Old building (1988); check heating, pipes and papers. Small for a 2-room; may rent closer to a 1-room price.",
    "map": "https://www.google.com/maps/search/?api=1&query=15-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10879791",
@@ -6542,7 +6256,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=23-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-25"
   },
   {
    "id": "10992508",
@@ -6560,26 +6274,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=29-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-26"
-  },
-  {
-   "id": "10930036",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-26",
-   "link": "https://www.unegui.mn/adv/10930036_bgd-8-r-khoroo-54-r-surguuliin-khazhuud-1-oroo-bair-43-64-m2/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/15/e3/15e39b3ee32e757b1458247d697baa6b.webp",
-   "district": "bg",
-   "area": "8-р хороо",
-   "price": 185000000,
-   "size": 43.64,
-   "rooms": 1,
-   "condition": "2013 building, needs work",
-   "needsRenovation": true,
-   "verdict": "skip",
-   "note": "High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=8-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26",
-   "firstPrice": 187650000
+   "renewed": "2026-12-25"
   },
   {
    "id": "10570092",
@@ -6670,7 +6365,7 @@
    "verdict": "skip",
    "note": "Seller is interested in barter. High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=2-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-25"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10972074",
@@ -6709,24 +6404,6 @@
    "renewed": "2026-12-23"
   },
   {
-   "id": "10993350",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-26",
-   "link": "https://www.unegui.mn/adv/10993350_botanik-tsentr-2-oroo-khudaldana/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/61/aa/61aa7724c7d4521fa9f63140fa0542a5.webp",
-   "district": "bz",
-   "area": "Ботаник",
-   "price": 188000000,
-   "size": 53.55,
-   "rooms": 2,
-   "condition": "New (2021)",
-   "needsRenovation": false,
-   "verdict": "skip",
-   "note": "Looks like the same home as another ad on this list. Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D0%BA%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
-  },
-  {
    "id": "10858550",
    "source": "unegui.mn",
    "dateFound": "2026-12-26",
@@ -6742,7 +6419,7 @@
    "verdict": "skip",
    "note": "Ground floor. Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D0%B4%D0%BD%D1%8B%202%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10993942",
@@ -6923,7 +6600,7 @@
    "verdict": "maybe",
    "note": "Low price per m² for a 2-room.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10871697",
@@ -6980,24 +6657,6 @@
    "renewed": "2026-12-26"
   },
   {
-   "id": "10993655",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-26",
-   "link": "https://www.unegui.mn/adv/10993655_bzd-zhukov-one-family-khotkhon-36-6mkv-2-oroo-oron-suuts/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/66/8d/668da6b43255f8adb13cf3f79b2d3515.webp",
-   "district": "bz",
-   "area": "15-р хороолол",
-   "price": 159000000,
-   "size": 37,
-   "rooms": 2,
-   "condition": "New (2022)",
-   "needsRenovation": false,
-   "verdict": "maybe",
-   "note": "Looks like the same home as another ad on this list. High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=15-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
-  },
-  {
    "id": "10878003",
    "source": "unegui.mn",
    "dateFound": "2026-12-26",
@@ -7031,7 +6690,7 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=19-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Khan-Uul%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10991866",
@@ -7139,7 +6798,7 @@
    "verdict": "maybe",
    "note": "Fair price for the area.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10973076",
@@ -7221,7 +6880,7 @@
    "photo": "https://cdn1.unegui.mn/media/cache1/28/cc/28cc6b1c672221179f33bfa53ab5bc88.webp",
    "district": "bz",
    "area": "42-р хороо",
-   "price": 140000000,
+   "price": 132000000,
    "size": 32,
    "rooms": 1,
    "condition": "2016 building, needs work",
@@ -7229,7 +6888,8 @@
    "verdict": "skip",
    "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=42-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-26",
+   "firstPrice": 140000000
   },
   {
    "id": "10909887",
@@ -7265,25 +6925,7 @@
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Total cost is high for the rent.",
    "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
-  },
-  {
-   "id": "10926100",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-26",
-   "link": "https://www.unegui.mn/adv/10926100_bgd-altai-khotkhony-khazhuud-rich-apartmentad-46-15mkv-2-oroo-oron-suuts/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/ba/43/ba4398e0b718f1f32e3e158bec8643bb.webp",
-   "district": "bg",
-   "area": "Алтай хотхон",
-   "price": 184000000,
-   "size": 46,
-   "rooms": 2,
-   "condition": "New (2019)",
-   "needsRenovation": false,
-   "verdict": "skip",
-   "note": "Looks like the same home as another ad on this list. Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10837095",
@@ -7481,7 +7123,7 @@
    "verdict": "maybe",
    "note": "A 1-room converted to 2 rooms; ask for the change papers. Low price per m² for a 2-room.",
    "map": "https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BB%D1%8B%D0%BD%20%D0%98%D0%BC%D0%B0%D1%80%D1%82%20Bayangol%20Ulaanbaatar",
-   "renewed": "2026-12-26"
+   "renewed": "2026-12-28"
   },
   {
    "id": "10993325",
@@ -7624,24 +7266,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar"
-  },
-  {
-   "id": "10994217",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-27",
-   "link": "https://www.unegui.mn/adv/10994217_nisekhed-2-shine-oroo-oron-suuts-khudaldana/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/08/26/0826386a27e86a574f8ad09e30141069.webp",
-   "district": "ku",
-   "area": "21-р хороо",
-   "price": 138000000,
-   "size": 41.23,
-   "rooms": 2,
-   "condition": "New (2026)",
-   "needsRenovation": false,
-   "verdict": "check",
-   "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10822091",
@@ -7658,7 +7284,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Top floor; check the roof. Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10932811",
@@ -7675,7 +7302,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Ground floor.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B0%D1%82%D1%83%D1%80%20%D1%85%D1%83%D0%B4%D0%B0%D0%BB%D0%B4%D0%B0%D0%B0%D0%BD%D1%8B%20%D1%82%D3%A9%D0%B2%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B0%D1%82%D1%83%D1%80%20%D1%85%D1%83%D0%B4%D0%B0%D0%BB%D0%B4%D0%B0%D0%B0%D0%BD%D1%8B%20%D1%82%D3%A9%D0%B2%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10907866",
@@ -7692,7 +7320,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Not finished yet; check the builder and the hand-over date. Low price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=37-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=37-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995742",
@@ -7709,7 +7338,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B0%D1%82%D1%83%D1%80%20%D1%85%D1%83%D0%B4%D0%B0%D0%BB%D0%B4%D0%B0%D0%B0%D0%BD%D1%8B%20%D1%82%D3%A9%D0%B2%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B0%D1%82%D1%83%D1%80%20%D1%85%D1%83%D0%B4%D0%B0%D0%BB%D0%B4%D0%B0%D0%B0%D0%BD%D1%8B%20%D1%82%D3%A9%D0%B2%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10819358",
@@ -7726,7 +7356,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Not finished yet; check the builder and the hand-over date. Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10847748",
@@ -7743,7 +7374,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995734",
@@ -7760,7 +7392,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Sold as a shop space on the ground floor, with papers for commercial use; check you can rent it as a home. Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10952624",
@@ -7777,7 +7410,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=24-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=24-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995591",
@@ -7794,7 +7428,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "You take over an order contract, so ask about the title papers. Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995568",
@@ -7811,7 +7446,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Top floor; check the roof.",
-   "map": "https://www.google.com/maps/search/?api=1&query=3-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=3-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-28"
   },
   {
    "id": "10995538",
@@ -7828,7 +7464,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Ground-floor unit set up for a shop; check the papers. Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=20-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Songinokhairkhan%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=20-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Songinokhairkhan%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10981873",
@@ -7845,7 +7482,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=39-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=39-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995497",
@@ -7862,7 +7500,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=3%2C%204%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=3%2C%204%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10956529",
@@ -7879,7 +7518,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995438",
@@ -7896,24 +7536,8 @@
    "needsRenovation": true,
    "verdict": "check",
    "note": "Outside the centre, so the rent may be lower. Old building (1995); check heating, pipes and papers.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%80%D0%B1%D0%B8%D1%82%20Songinokhairkhan%20Ulaanbaatar"
-  },
-  {
-   "id": "10995453",
-   "source": "unegui.mn",
-   "dateFound": "2026-12-27",
-   "link": "https://www.unegui.mn/adv/10995453_buren-tavilgatai-tseverkhen-bair-zarna/",
-   "photo": "https://cdn1.unegui.mn/media/cache1/2e/63/2e639f402535d4ad98aa3ddebdc640fc.webp",
-   "district": "bz",
-   "area": "14-р хороо",
-   "price": 193000000,
-   "size": 57,
-   "rooms": 2,
-   "condition": "2015 building, needs work",
-   "needsRenovation": true,
-   "verdict": "skip",
-   "note": "Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=14-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%80%D0%B1%D0%B8%D1%82%20Songinokhairkhan%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995447",
@@ -7930,7 +7554,8 @@
    "needsRenovation": true,
    "verdict": "maybe",
    "note": "Ground floor. High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=31-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=31-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995425",
@@ -7947,7 +7572,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=23-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=23-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995409",
@@ -7964,7 +7590,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=41-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=41-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995399",
@@ -7981,7 +7608,8 @@
    "needsRenovation": true,
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Very small; the same building lists 9 m² as the old measure, so check the real size.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A2%D3%A9%D0%BC%D3%A9%D1%80%20%D0%B7%D0%B0%D0%BC%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A2%D3%A9%D0%BC%D3%A9%D1%80%20%D0%B7%D0%B0%D0%BC%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-28"
   },
   {
    "id": "10898653",
@@ -7998,7 +7626,8 @@
    "needsRenovation": true,
    "verdict": "maybe",
    "note": "Looks like the same home as another ad on this list. Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=1-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=1-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar",
+   "renewed": "2026-12-28"
   },
   {
    "id": "10982230",
@@ -8015,7 +7644,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "The title says 46 m² but the details say 49 m²; check the size. Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=32-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=32-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995307",
@@ -8032,7 +7662,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=24-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=24-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10942280",
@@ -8049,7 +7680,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995288",
@@ -8066,7 +7698,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Seller would also rent it out for 1.3M a month, so expect about that rent. Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995283",
@@ -8083,7 +7716,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Top floor; check the roof. Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995215",
@@ -8100,7 +7734,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%B0%D0%BB%D0%B4%D0%B2%D0%B0%D1%80%D1%82%D1%8B%D0%BD%20%D1%8D%D0%BC%D0%BD%D1%8D%D0%BB%D1%8D%D0%B3%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%B0%D0%BB%D0%B4%D0%B2%D0%B0%D1%80%D1%82%D1%8B%D0%BD%20%D1%8D%D0%BC%D0%BD%D1%8D%D0%BB%D1%8D%D0%B3%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10989250",
@@ -8117,7 +7752,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. You take over an order contract, so ask about the title papers.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%84%D0%B8%D1%86%D0%B5%D1%80%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10941848",
@@ -8134,7 +7770,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. You take over an order contract, so ask about the title papers.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10929113",
@@ -8151,7 +7788,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. The ad text says 205M, so ask for the real price.",
-   "map": "https://www.google.com/maps/search/?api=1&query=9-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Sukhbaatar%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=9-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Sukhbaatar%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10995061",
@@ -8168,7 +7806,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=22-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=22-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10971671",
@@ -8185,7 +7824,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=3%2C%204%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=3%2C%204%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10645296",
@@ -8202,7 +7842,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Seller says it is already renovated. Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=30-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=30-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10994979",
@@ -8219,7 +7860,8 @@
    "needsRenovation": true,
    "verdict": "maybe",
    "note": "Small for a 2-room; may rent closer to a 1-room price. Old building (1986); check heating, pipes and papers.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%B0%D0%BD%D1%8B%D0%BD%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20Songinokhairkhan%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%B0%D0%BD%D1%8B%D0%BD%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20Songinokhairkhan%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10994880",
@@ -8236,7 +7878,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Seller takes a car as part payment.",
-   "map": "https://www.google.com/maps/search/?api=1&query=8-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=8-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10871696",
@@ -8253,7 +7896,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=8-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=8-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10994867",
@@ -8270,7 +7914,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10994860",
@@ -8287,7 +7932,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Seller says it is already renovated.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD%20%D0%BD%D1%83%D1%83%D1%80%20Sukhbaatar%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10892086",
@@ -8304,7 +7950,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-28"
   },
   {
    "id": "10856719",
@@ -8321,7 +7968,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Top floor; check the roof. Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=1-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=1-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10548307",
@@ -8338,7 +7986,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=5%20%D1%88%D0%B0%D1%80%20Songinokhairkhan%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=5%20%D1%88%D0%B0%D1%80%20Songinokhairkhan%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10847950",
@@ -8355,7 +8004,8 @@
    "needsRenovation": true,
    "verdict": "check",
    "note": "Outside the centre, so the rent may be lower. Top floor; check the roof.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A3%D1%80%D0%B3%D0%B0%D1%85%20%D0%BD%D0%B0%D1%80%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A3%D1%80%D0%B3%D0%B0%D1%85%20%D0%BD%D0%B0%D1%80%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10891534",
@@ -8372,7 +8022,8 @@
    "needsRenovation": true,
    "verdict": "maybe",
    "note": "Seller says it needs renovation. Ground floor.",
-   "map": "https://www.google.com/maps/search/?api=1&query=4-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=4-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10913789",
@@ -8389,7 +8040,8 @@
    "needsRenovation": true,
    "verdict": "check",
    "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10708446",
@@ -8406,7 +8058,8 @@
    "needsRenovation": true,
    "verdict": "check",
    "note": "29 m² is the old size, now made bigger; ask for the change papers. Old building (1989); check heating, pipes and papers.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10963562",
@@ -8423,7 +8076,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=23-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=23-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10633747",
@@ -8440,7 +8094,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Seller offers one year to pay half. Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10861933",
@@ -8457,7 +8112,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%BE%D0%B3%D0%B4-%D0%90%D1%80%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%BE%D0%B3%D0%B4-%D0%90%D1%80%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10650529",
@@ -8474,7 +8130,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Seller still has a loan on it, so cash only. Fair price for the area.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10910728",
@@ -8491,7 +8148,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%90%D0%BB%D1%82%D0%B0%D0%B9%20%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD%20Bayangol%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10994746",
@@ -8508,7 +8166,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "High price per m².",
-   "map": "https://www.google.com/maps/search/?api=1&query=19-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=19-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10099671",
@@ -8525,7 +8184,8 @@
    "needsRenovation": true,
    "verdict": "maybe",
    "note": "Ground floor. Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10902689",
@@ -8542,7 +8202,8 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "Looks like the same home as another ad on this list. Top floor; check the roof.",
-   "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=River%20stone%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10991662",
@@ -8559,7 +8220,8 @@
    "needsRenovation": false,
    "verdict": "skip",
    "note": "Total cost is high for the rent.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D0%BA%20Bayanzurkh%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D0%BA%20Bayanzurkh%20Ulaanbaatar",
+   "renewed": "2026-12-27"
   },
   {
    "id": "10293040",
@@ -8576,7 +8238,8 @@
    "needsRenovation": false,
    "verdict": "maybe",
    "note": "Low price per m² for a 2-room.",
-   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-28"
   },
   {
    "id": "10951515",
@@ -8593,7 +8256,1249 @@
    "needsRenovation": true,
    "verdict": "skip",
    "note": "New ad for a home that was on this list before. Seller did small repairs. High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=3-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar",
+   "renewed": "2026-12-07"
+  },
+  {
+   "id": "10379037",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10379037_2-oroo-bair-iaaraltai-zarna/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/79/41/7941f6f71f80139cb0cabc341ed2bd57.webp",
+   "district": "bz",
+   "area": "40-р хороо",
+   "price": 195000000,
+   "size": 56.2,
+   "rooms": 2,
+   "condition": "New (2021)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=40-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10608207",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10608207_skhd-iin-6-r-khoroo-khanyn-materiald-46-55mkv-2-oroo-oron-suuts-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/7c/0f/7c0f598cbc967bd71ec6283ca08b34f6.webp",
+   "district": "sh",
+   "area": "2-р хороо",
+   "price": 129000000,
+   "size": 46.55,
+   "rooms": 2,
+   "condition": "2012 building, needs work",
+   "needsRenovation": true,
+   "verdict": "maybe",
+   "note": "Top floor; check the roof. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=2-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Songinokhairkhan%20Ulaanbaatar"
+  },
+  {
+   "id": "10666124",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10666124_khud-19-r-khoroo-tuul-one-khotkhony-baruun-tald-40-mkv-1-oroo-oron-suuts-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/82/38/8238eb95127425e3a03b911e3ba5dad4.webp",
+   "district": "ku",
+   "area": "19-р хороо",
+   "price": 164000000,
+   "size": 40,
+   "rooms": 1,
+   "condition": "New (2025)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=19-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10698391",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10698391_dulaakhan-bair-khotkhon-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/21/e4/21e4ab51e7130ad685719f717bfbe73f.webp",
+   "district": "bg",
+   "area": "9-р хороо",
+   "price": 190000000,
+   "size": 38.4,
+   "rooms": 2,
+   "condition": "New (2025)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=9-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10728081",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10728081_moskva-khoroolol-137-r-bairand-54-5mkv-2-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/40/8f/408f27c9c63ed00604b3be537c4cac10.webp",
+   "district": "sh",
+   "area": "Москва хороолол",
+   "price": 180000000,
+   "size": 54.5,
+   "rooms": 2,
+   "condition": "2013 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar"
+  },
+  {
+   "id": "10826490",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10826490_bzd-ulaankhuaran-baganat-orgoo-26-3mkv-1-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/07/45/07458911693d55db20b873541109498a.webp",
+   "district": "bz",
+   "area": "Улаанхуаран",
+   "price": 135000000,
+   "size": 26.3,
+   "rooms": 1,
+   "condition": "New (2020)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A3%D0%BB%D0%B0%D0%B0%D0%BD%D1%85%D1%83%D0%B0%D1%80%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10834867",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10834867_120n-miangat-dol-khotkhond-32-41mkv-gal-togoo-tusdaa-1-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/52/dc/52dcf3cb971a977b0be0b65aad0caf46.webp",
+   "district": "ku",
+   "area": "19-р хороолол",
+   "price": 153000000,
+   "size": 32.41,
+   "rooms": 1,
+   "condition": "New (2022)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Looks like the same home as another ad on this list. Seller says no renovation is needed.",
+   "map": "https://www.google.com/maps/search/?api=1&query=19-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10846745",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10846745_khaldvartyn-etsest-erchimt-khotkhond-2-oroo-mash-khiamd/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/55/ee/55ee08f4b283f58cd2e74810132b8531.webp",
+   "district": "bz",
+   "area": "Халдвартын эмнэлэг",
+   "price": 168860000,
+   "size": 52.69,
+   "rooms": 2,
+   "condition": "New, not finished",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Not finished yet; check the builder and the hand-over date. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%B0%D0%BB%D0%B4%D0%B2%D0%B0%D1%80%D1%82%D1%8B%D0%BD%20%D1%8D%D0%BC%D0%BD%D1%8D%D0%BB%D1%8D%D0%B3%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10850765",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10850765_bzd-ogoomor-khotkhond-gerchilgee-belen-2-oroo-oron-suuts-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/01/95/0195e7ea82cb5a740aac6852d5c92588.webp",
+   "district": "bz",
+   "area": "42-р хороо",
+   "price": 185000000,
+   "size": 63.76,
+   "rooms": 2,
+   "condition": "2013 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Ground floor. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=42-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10876492",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10876492_nisekhed-shine-2oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/7d/1b/7d1b18c07efcde31a51a015fb9f8f9b0.webp",
+   "district": "ku",
+   "area": "21-р хороо",
+   "price": 175000000,
+   "size": 53.4,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10886440",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10886440_altai-khotkhon-ard-rich-apartment-2-oroo-zarna/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/79/ea/79eab24478a749e5d66300b4decd3d3c.webp",
+   "district": "bg",
+   "area": "24-р хороо",
+   "price": 185000000,
+   "size": 46.12,
+   "rooms": 2,
+   "condition": "2018 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Looks like the same home as another ad on this list. Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=24-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10887013",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10887013_iaarmagt-nam-gum-khotkhond-2oroa/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/de/5d/de5d9e7080d7815eb2c27a0234f276fa.webp",
+   "district": "ku",
+   "area": "23-р хороо",
+   "price": 150000000,
+   "size": 40.05,
+   "rooms": 2,
+   "condition": "New (2022)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. The ad text says 160M and another floor; ask the seller.",
+   "map": "https://www.google.com/maps/search/?api=1&query=23-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10900295",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10900295_nisekhed-2oroa/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/7a/bc/7abc5923ff9846aac0992cb54656fc01.webp",
+   "district": "ku",
+   "area": "21-р хороо",
+   "price": 166000000,
+   "size": 46.4,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10907297",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10907297_sansar-ktms-khazhuud-erdem-khotkhon-gal-togoo-tusdaa-1-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/d0/50/d0508c77741497815c283a0e9b8f8182.webp",
+   "district": "bz",
+   "area": "КТМС",
+   "price": 150000000,
+   "size": 40.5,
+   "rooms": 1,
+   "condition": "2017 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Low price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%A2%D0%9C%D0%A1%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10933095",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10933095_tsaiz-d-36mkv-buren-tavilgatai-1-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/98/3f/983fe2f1eabe9f9e99cf49db5b7e3a4d.webp",
+   "district": "bz",
+   "area": "32-р хороо",
+   "price": 139000000,
+   "size": 36.08,
+   "rooms": 1,
+   "condition": "New (2021)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Low price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=32-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10944624",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10944624_khud-iaarmag-khanbogd-khoroolold-2-oroo-55-01mkv-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/74/32/743238915ba7d92220eee74dd054a1b3.webp",
+   "district": "ku",
+   "area": "24-р хороо",
+   "price": 179000000,
+   "size": 55.01,
+   "rooms": 2,
+   "condition": "2017 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=24-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10948690",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10948690_teevriin-tovchoond-2-oroo-bair-zarna/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/07/5f/075f548510e8f454b2db590530c5de1a.webp",
+   "district": "bg",
+   "area": "Тээврийн товчоо",
+   "price": 200000000,
+   "size": 19,
+   "rooms": 2,
+   "condition": "1996 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Only 19 m². A 1-room converted to 2 rooms; ask for the change papers.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A2%D1%8D%D1%8D%D0%B2%D1%80%D0%B8%D0%B9%D0%BD%20%D1%82%D0%BE%D0%B2%D1%87%D0%BE%D0%BE%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10951702",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10951702_bzd-happy-town-khotkhon-2oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/85/fd/85fd4ecc6946535c463fb0e974373610.webp",
+   "district": "bz",
+   "area": "5-р хороо",
+   "price": 190000000,
+   "size": 46.4,
+   "rooms": 2,
+   "condition": "2015 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=5-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10961305",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10961305_iaarmag-khanbogd-khotkhond-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/94/a3/94a3fe554f165899bfe8ee3f2570ad8f.webp",
+   "district": "ku",
+   "area": "24-р хороо",
+   "price": 180000000,
+   "size": 55.01,
+   "rooms": 2,
+   "condition": "2017 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=24-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10967619",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10967619_khud-iaarmag-khanbogd-khotkhond-57-57mkv-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/e7/99/e799bb91dc1a86aabe582548a60c9d43.webp",
+   "district": "ku",
+   "area": "24-р хороо",
+   "price": 195000000,
+   "size": 57.57,
+   "rooms": 2,
+   "condition": "2018 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=24-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10975987",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10975987_19-r-khoroolol-urd-park-house-khotkhond/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/38/8a/388a6695ddc18ac78de518989060bb7c.webp",
+   "district": "ku",
+   "area": "2-р хороо",
+   "price": 130000000,
+   "size": 31.2,
+   "rooms": 1,
+   "condition": "2014 building, ready to live in",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Seller says no renovation is needed. Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=2-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10976856",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10976856_ulaankhuarand-shine-51-mkv-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/05/e8/05e8147b427a9773719c93cc99fd14ea.webp",
+   "district": "bz",
+   "area": "Улаанхуаран",
+   "price": 194000000,
+   "size": 51,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A3%D0%BB%D0%B0%D0%B0%D0%BD%D1%85%D1%83%D0%B0%D1%80%D0%B0%D0%BD%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10977956",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10977956_iaarmag-nukht-bogdkhan-residence-49mk-2-oroo-bair-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/8f/43/8f43900b30dae4eea28833ccaf5b92f7.webp",
+   "district": "ku",
+   "area": "Яармаг",
+   "price": 171500000,
+   "size": 49,
+   "rooms": 2,
+   "condition": "New, not finished",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Not finished yet; check the builder and the hand-over date. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10980032",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10980032_bzd-iin-10-r-khoroo-goot-town-khotkhon-12-davkhar-bairny-6-n-davkhart-47-75-m2-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/36/6d/366da59cc8ef8264b7dee83085511284.webp",
+   "district": "bz",
+   "area": "10-р хороо",
+   "price": 191000000,
+   "size": 47.75,
+   "rooms": 2,
+   "condition": "New (2023)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10986411",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10986411_nisekh-family-residence2-khotkhond-35-01mkv-1-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/f4/1d/f41d5ef83a86ee600722a8e6e3b5ed4c.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 122530000,
+   "size": 35.01,
+   "rooms": 1,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Title papers expected in January 2027. Low price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10987053",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10987053_khud-khongor-apartmentyn-urd-37mkv-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/5f/7d/5f7dd12f59ecc4c799802d2cbd964609.webp",
+   "district": "ku",
+   "area": "3-р хороо",
+   "price": 170000000,
+   "size": 37,
+   "rooms": 2,
+   "condition": "2012 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "High price per m².",
    "map": "https://www.google.com/maps/search/?api=1&query=3-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10991507",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10991507_khud-8-r-khoroo-morin-toiruulagyn-chankh-urd-family-garden/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/53/08/53088db2b5bee7f8f6869d8fed559a6e.webp",
+   "district": "ku",
+   "area": "8-р хороо",
+   "price": 134120000,
+   "size": 47,
+   "rooms": 2,
+   "condition": "New, not finished",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "You take over an order contract, so ask about the title papers. Not finished yet; check the builder and the hand-over date.",
+   "map": "https://www.google.com/maps/search/?api=1&query=8-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10995968",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10995968_sbd-100-ail-khevleliin-khureelengiin-ard-2-oroo-bair-zarna/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/b2/ed/b2ed342f3e97cd5584c18623494997a5.webp",
+   "district": "sb",
+   "area": "10-р хороо",
+   "price": 150000000,
+   "size": 32,
+   "rooms": 2,
+   "condition": "2016 building, needs work",
+   "needsRenovation": true,
+   "verdict": "maybe",
+   "note": "Small for a 2-room; may rent closer to a 1-room price. High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Sukhbaatar%20Ulaanbaatar"
+  },
+  {
+   "id": "10996116",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10996116_bzd-duurgiig-emnelegiin-khazhuud-ineemseglel-khotkhon-44-29mkv-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/b3/8c/b38c41aae16ac3da6467c818030fd958.webp",
+   "district": "bz",
+   "area": "Баянзүрх дүүрэг",
+   "price": 179000000,
+   "size": 44.29,
+   "rooms": 2,
+   "condition": "New (2020)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Top floor; check the roof.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%B0%D1%8F%D0%BD%D0%B7%D2%AF%D1%80%D1%85%20%D0%B4%D2%AF%D2%AF%D1%80%D1%8D%D0%B3%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10996272",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10996272_10-r-khoroolol-golden-park-buren-tavilgatai-1-oroo-26m-kv-zarna/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/11/90/11900b4b82c6239fe4ecd06419d4da84.webp",
+   "district": "bg",
+   "area": "10-р хороолол",
+   "price": 105000000,
+   "size": 26,
+   "rooms": 1,
+   "condition": "2011 building, needs work",
+   "needsRenovation": true,
+   "verdict": "maybe",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10996975",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10996975_bgd-gemtliin-emnelgiin-iag-urd-tald-1-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/87/01/870138a90ca577597d491922003023b2.webp",
+   "district": "bg",
+   "area": "Гэмтэл согог судлалын үндэсний төв",
+   "price": 115000000,
+   "size": 28,
+   "rooms": 1,
+   "condition": "Renovated, 2012 building",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Seller says it is already renovated. Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%93%D1%8D%D0%BC%D1%82%D1%8D%D0%BB%20%D1%81%D0%BE%D0%B3%D0%BE%D0%B3%20%D1%81%D1%83%D0%B4%D0%BB%D0%B0%D0%BB%D1%8B%D0%BD%20%D2%AF%D0%BD%D0%B4%D1%8D%D1%81%D0%BD%D0%B8%D0%B9%20%D1%82%D3%A9%D0%B2%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10997267",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997267_khoroollyn-etsest-2-oroo-oron-suuts/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/f5/5c/f55cd88239fdc1434188847e84a17050.webp",
+   "district": "bg",
+   "area": "4-р хороолол",
+   "price": 125000000,
+   "size": 30,
+   "rooms": 2,
+   "condition": "Renovated, 2008 building",
+   "needsRenovation": false,
+   "verdict": "check",
+   "note": "Seller says it is already renovated. Ground floor.",
+   "map": "https://www.google.com/maps/search/?api=1&query=4-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10997271",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997271_baianzurkh-duurgiin-emneleg-ineemseglel-khotkhond-44-29-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/36/28/3628d610e470a45b3f653aa61a73c613.webp",
+   "district": "bz",
+   "area": "Баянзүрх дүүрэг",
+   "price": 179000000,
+   "size": 44.29,
+   "rooms": 2,
+   "condition": "New (2020)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%B0%D1%8F%D0%BD%D0%B7%D2%AF%D1%80%D1%85%20%D0%B4%D2%AF%D2%AF%D1%80%D1%8D%D0%B3%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997287",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997287_tsaiz-skyresidence-2-khotkhond-1-bolon-2oroo-bair-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/cc/3b/cc3b97c367b0dcf634c339184bf569ee.webp",
+   "district": "bz",
+   "area": "22-р хороо",
+   "price": 185000000,
+   "size": 51.5,
+   "rooms": 2,
+   "condition": "New (2022)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Seller says it is already renovated. Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=22-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997321",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997321_nisekh-shurt-khotkhond-2-oroo-shine-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/ff/3e/ff3ef5fb4c26a6fb0555e61b3ff23d31.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 148000000,
+   "size": 43,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "The ad gives two different floors; ask the seller. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997332",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997332_baianzurkh-duureg-deer-2oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/78/ab/78ab7b06d0969e319f83e917b1e0c4d0.webp",
+   "district": "bz",
+   "area": "13-р хороо",
+   "price": 166000000,
+   "size": 34.33,
+   "rooms": 2,
+   "condition": "New (2021)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "A 1-room converted to 2 rooms; ask for the change papers. High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=13-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997346",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997346_nalaikh-duuregt-2-oroo-bair-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/9f/96/9f966ddac67d18f48f5cb522a1afc240.webp",
+   "district": "na",
+   "area": "2-р хороо",
+   "price": 120000000,
+   "size": 56,
+   "rooms": 2,
+   "condition": "2015 building, needs work",
+   "needsRenovation": true,
+   "verdict": "maybe",
+   "note": "Outside the centre, so the rent may be lower. Seller is interested in barter.",
+   "map": "https://www.google.com/maps/search/?api=1&query=2-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Nalaikh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997349",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997349_sky-residence-2-khotkhond-30-37-m2-1-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/44/32/44328e1556496e15123b664885061ed1.webp",
+   "district": "bz",
+   "area": "Цайз",
+   "price": 135000000,
+   "size": 30.37,
+   "rooms": 1,
+   "condition": "New (2022)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A6%D0%B0%D0%B9%D0%B7%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997357",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997357_sky-residence-2-khotkhond-51-55-m2-2-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/6f/96/6f96f35f53515c58b425849c509d525a.webp",
+   "district": "bz",
+   "area": "Цайз",
+   "price": 185000000,
+   "size": 51.55,
+   "rooms": 2,
+   "condition": "New (2022)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%A6%D0%B0%D0%B9%D0%B7%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997372",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997372_ub-town-khotkhony-zuun-tald-39-78-mkv-2-oroo-oron-suuts-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/e4/1e/e41e0e21b6ed3592d5ded3dc55180d56.webp",
+   "district": "ku",
+   "area": "19-р хороолол",
+   "price": 180000000,
+   "size": 39.78,
+   "rooms": 2,
+   "condition": "2011 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=19-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997396",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997396_khud-19r-khoroo-dol-khotkhond-1-oroo-oron-suuts/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/35/3e/353e9edbc0a95515dd94cd052d6a66a4.webp",
+   "district": "ku",
+   "area": "19-р хороо",
+   "price": 159000000,
+   "size": 32.41,
+   "rooms": 1,
+   "condition": "2018 building, ready to live in",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Looks like the same home as another ad on this list. Seller says no renovation is needed.",
+   "map": "https://www.google.com/maps/search/?api=1&query=19-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997415",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997415_nisekhiin-toirogt-2-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/db/f4/dbf44444cba43351de0b8521d8c94e4e.webp",
+   "district": "ku",
+   "area": "21-р хороо",
+   "price": 145000000,
+   "size": 42,
+   "rooms": 2,
+   "condition": "New (2022)",
+   "needsRenovation": false,
+   "verdict": "check",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=21-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997429",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997429_bzd-botanik-t-khoimor-orgoo-khotkhond-2-oroo-oron-suuts/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/aa/d3/aad34d98019da70e96ad443579c32c71.webp",
+   "district": "bz",
+   "area": "10-р хороо",
+   "price": 183810000,
+   "size": 55.7,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997435",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997435_khud-nisekh-21-r-khoroo-shurt-khotkhond-42-29mkv-2-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/94/e8/94e88728791ed39026cee1de85e3695e.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 143080000,
+   "size": 42.29,
+   "rooms": 2,
+   "condition": "New (2023)",
+   "needsRenovation": false,
+   "verdict": "check",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997447",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997447_nisekh-57-03mkv-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/f7/4b/f74b87da2cf1be734e03ba32860ed593.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 165390000,
+   "size": 57.03,
+   "rooms": 2,
+   "condition": "2016 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997481",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997481_bzd-ulaankhuarand-gegee-39-r-bairand-1-oroo-oron-suu/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/cd/a2/cda23faeec39a6c3848a13bac0c24a8a.webp",
+   "district": "bz",
+   "area": "16-р хороо",
+   "price": 127000000,
+   "size": 41,
+   "rooms": 1,
+   "condition": "New (2019), needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Looks like the same home as another ad on this list. Seller says it needs renovation.",
+   "map": "https://www.google.com/maps/search/?api=1&query=16-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997490",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997490_bgd-ekh-nialkhasyn-khoino-47-33mkv-2-oroo-oron-suuts-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/fb/a8/fba81faac3d96c50f3f3ae326b81d9c6.webp",
+   "district": "bg",
+   "area": "3, 4 хороолол",
+   "price": 178000000,
+   "size": 47.33,
+   "rooms": 2,
+   "condition": "2017 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Looks like the same home as another ad on this list. Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=3%2C%204%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10997492",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997492_bzd-asait-khudaldaany-tov-eson-orgoo-khotkhond-50mkv-2-oroo-bair-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/b3/dd/b3dde04a231ba0b510fec904554d79a3.webp",
+   "district": "bz",
+   "area": "32-р хороо",
+   "price": 193000000,
+   "size": 50,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=32-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997500",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997500_bzd-asait-khudaldaany-tov-eson-orgoo-khotkhond-46mkv-2oroo-bair-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/f0/a1/f0a106fab7c6a5965c10fecf7b52ac71.webp",
+   "district": "bz",
+   "area": "32-р хороо",
+   "price": 179000000,
+   "size": 46,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=32-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997507",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997507_nisekhed-39mkv-2-oroo-shine-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/ad/b0/adb0a67063c045ce4ecef7641c7c7083.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 145000000,
+   "size": 39,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "check",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997529",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997529_1-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/7c/9d/7c9d03407625a3dfed1c05903cd64430.webp",
+   "district": "bz",
+   "area": "38-р хороо",
+   "price": 126000000,
+   "size": 24,
+   "rooms": 1,
+   "condition": "New (2025)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=38-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10997536",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997536_khangai-khotkhond-2-oroo-bair-zarna-khiamd/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/b7/e5/b7e57c624ae22fe35c330a84fb56f9b2.webp",
+   "district": "sb",
+   "area": "11-р хороо",
+   "price": 151600000,
+   "size": 37.9,
+   "rooms": 2,
+   "condition": "2016 building, needs work",
+   "needsRenovation": true,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Seller says it needs small repairs.",
+   "map": "https://www.google.com/maps/search/?api=1&query=11-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Sukhbaatar%20Ulaanbaatar"
+  },
+  {
+   "id": "10997537",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997537_100-ail-khudaldaany-atlas-tov-1oroo-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/96/a7/96a7c5ed090cc7c97a846447ab25317f.webp",
+   "district": "sb",
+   "area": "100 айл",
+   "price": 132000000,
+   "size": 30.15,
+   "rooms": 1,
+   "condition": "2010 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "The bathroom still needs work. High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=100%20%D0%B0%D0%B9%D0%BB%20Sukhbaatar%20Ulaanbaatar"
+  },
+  {
+   "id": "10997551",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997551_khangai-khotkhond-2-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/fe/b9/feb9b6a3fe5d7449f0115de8d68d5795.webp",
+   "district": "sb",
+   "area": "100 айл",
+   "price": 151600000,
+   "size": 37.9,
+   "rooms": 2,
+   "condition": "New (2019), needs work",
+   "needsRenovation": true,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Seller says it needs small repairs.",
+   "map": "https://www.google.com/maps/search/?api=1&query=100%20%D0%B0%D0%B9%D0%BB%20Sukhbaatar%20Ulaanbaatar"
+  },
+  {
+   "id": "10997727",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997727_khan-uul-25-r-khoroo-dulaakhan-bair-3-1-oroo-bair-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/d4/aa/d4aafe5fbe468a8d13cd3070afa55536.webp",
+   "district": "ku",
+   "area": "25-р хороо",
+   "price": 116000000,
+   "size": 37,
+   "rooms": 1,
+   "condition": "New (2023)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Low price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=25-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997780",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997780_iaarmag-khanbogd-khotkhon-2oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/9e/0e/9e0e474f49fc4496da7b22f74a2decb8.webp",
+   "district": "ku",
+   "area": "Яармаг",
+   "price": 188460000,
+   "size": 57.11,
+   "rooms": 2,
+   "condition": "New (2021)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%AF%D0%B0%D1%80%D0%BC%D0%B0%D0%B3%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997820",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997820_iaarmag-garden-villa-khotkhond-52-44mkv-2-oroo-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/08/9e/089e5a881be7e26263ed55709636b60b.webp",
+   "district": "ku",
+   "area": "6-р хороо",
+   "price": 190000000,
+   "size": 52.44,
+   "rooms": 2,
+   "condition": "New (2020)",
+   "needsRenovation": false,
+   "verdict": "skip",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=6-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997837",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997837_1-khoroolold-gal-togoo-tusdaa-2-oroo-khiamd-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/43/9d/439d53ba9f208aed3755b03f2f60f6e0.webp",
+   "district": "sh",
+   "area": "1-р хороолол",
+   "price": 163000000,
+   "size": 29,
+   "rooms": 2,
+   "condition": "1990 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Old building (1990); check heating, pipes and papers. Small for a 2-room; may rent closer to a 1-room price.",
+   "map": "https://www.google.com/maps/search/?api=1&query=1-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Songinokhairkhan%20Ulaanbaatar"
+  },
+  {
+   "id": "10997862",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997862_khud-9-r-khoroo-nisekh-buiant-orgoo-khotkhon-49-12mkv-2-oroo-shine-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/f3/a3/f3a365ff06bef4ae0aa94202272aa2d0.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 162000000,
+   "size": 49.12,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997884",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997884_buiant-orgoo-khotkhond-49-12-mkv-2-oroo-shine-oron-suuts-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/6d/7c/6d7cad6a44044ec0b25ef36962c9a2ca.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 162000000,
+   "size": 49.12,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997889",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997889_nisekh-buiant-orgoo-2-oroo-47-kvm/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/2a/99/2a99033093ff671e3a2c0e504f5ee26f.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 162000000,
+   "size": 49.12,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10997907",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10997907_khud-nisekh-dulaakhan-3-bairand-gerchilgee-belen-tokhilog-1-oroo-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/cc/ab/ccab12e6d47a2a80401dff2c401e1bd4.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 116000000,
+   "size": 37,
+   "rooms": 1,
+   "condition": "New (2023)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Low price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10998005",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10998005_nisekh-family-residence2-khotkhond-48-4m2-2-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/26/74/26746f5d5fff5514c07173b775c956d3.webp",
+   "district": "ku",
+   "area": "25-р хороо",
+   "price": 169400000,
+   "size": 48.4,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=25-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10998008",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10998008_baianzurkh-duurgiin-emnelgiin-khazhuud-ineemseglel-khotkhond-44-29mkv-2-oroo-oron-suu/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/2d/61/2d6197b19010e58f78e4d571f7df1c73.webp",
+   "district": "bz",
+   "area": "Баянзүрх дүүрэг",
+   "price": 179000000,
+   "size": 44.29,
+   "rooms": 2,
+   "condition": "New (2020)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. Top floor; check the roof.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%B0%D1%8F%D0%BD%D0%B7%D2%AF%D1%80%D1%85%20%D0%B4%D2%AF%D2%AF%D1%80%D1%8D%D0%B3%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10998020",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10998020_khud-nisekhiin-toirgiin-baruun-urd-monkh-khotkhond-40mkv-2-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/f4/b9/f4b972a90561492e55fb3998307637ea.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 134900000,
+   "size": 40,
+   "rooms": 2,
+   "condition": "Renovated, 2018 building",
+   "needsRenovation": false,
+   "verdict": "check",
+   "note": "A 1-room converted to 2 rooms; ask for the change papers. Seller says it is already renovated.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10998027",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10998027_baianzurkh-duurgiin-emnelegiin-baruun-tald-ineemseglel-khotkhond-44-29-2oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/b3/93/b3934eccfae1392b4f4e1c2a4997d705.webp",
+   "district": "bz",
+   "area": "Баянзүрх дүүрэг",
+   "price": 179000000,
+   "size": 44.29,
+   "rooms": 2,
+   "condition": "New (2020)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%B0%D1%8F%D0%BD%D0%B7%D2%AF%D1%80%D1%85%20%D0%B4%D2%AF%D2%AF%D1%80%D1%8D%D0%B3%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10998028",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10998028_gemtel-narlag-apartment-39mkv-2-oroo/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/2e/ae/2eae4bf622a288be66674b169b722c7b.webp",
+   "district": "bg",
+   "area": "Гэмтэл согог судлалын үндэсний төв",
+   "price": 150000000,
+   "size": 39,
+   "rooms": 2,
+   "condition": "2011 building, needs work",
+   "needsRenovation": true,
+   "verdict": "maybe",
+   "note": "Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%93%D1%8D%D0%BC%D1%82%D1%8D%D0%BB%20%D1%81%D0%BE%D0%B3%D0%BE%D0%B3%20%D1%81%D1%83%D0%B4%D0%BB%D0%B0%D0%BB%D1%8B%D0%BD%20%D2%AF%D0%BD%D0%B4%D1%8D%D1%81%D0%BD%D0%B8%D0%B9%20%D1%82%D3%A9%D0%B2%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10719973",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10719973_nisekh-buiantukhaa-tovert-2-oroo-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/1a/e6/1ae65c9855356b5f1c3847ee0c99a41d.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 170000000,
+   "size": 46.98,
+   "rooms": 2,
+   "condition": "New (2024)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Top floor; check the roof. Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10839832",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10839832_nisekhed-shine-bair/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/46/ee/46eec7d5fa7979e1c826c903df59fcf0.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 135000000,
+   "size": 41.14,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "check",
+   "note": "Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10940748",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10940748_bgd-11-r-khoroo-ekh-nialkhsyn-khoino-50-53mkv-2-oroo-oron-suuts-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/a0/77/a077bf9af65297eda6ad34bd365c93ce.webp",
+   "district": "bg",
+   "area": "3, 4 хороолол",
+   "price": 190000000,
+   "size": 50.53,
+   "rooms": 2,
+   "condition": "2013 building, needs work",
+   "needsRenovation": true,
+   "verdict": "skip",
+   "note": "Top floor; check the roof. Fair price for the area.",
+   "map": "https://www.google.com/maps/search/?api=1&query=3%2C%204%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D0%BB%20Bayangol%20Ulaanbaatar"
+  },
+  {
+   "id": "10958675",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10958675_bzd-ikh-zasag-surguuliin-urd-one-family-khotkhond-2-oroo-bair-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/04/17/0417349cd6941225bd7ed3feaf46f2cc.webp",
+   "district": "bz",
+   "area": "4-р хороо",
+   "price": 159000000,
+   "size": 36.6,
+   "rooms": 2,
+   "condition": "New (2022)",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "Looks like the same home as another ad on this list. High price per m².",
+   "map": "https://www.google.com/maps/search/?api=1&query=4-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Bayanzurkh%20Ulaanbaatar"
+  },
+  {
+   "id": "10960486",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10960486_khud-nisekhiin-toirog-tsagaan-khaalga-khotkhond-51-07mkv-2oroo-oron-suuts/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/94/96/94965e8e1160ff02f664b876ae32c481.webp",
+   "district": "ku",
+   "area": "Нисэх",
+   "price": 158320000,
+   "size": 51.07,
+   "rooms": 2,
+   "condition": "New, not finished",
+   "needsRenovation": false,
+   "verdict": "maybe",
+   "note": "You take over an order contract, so ask about the title papers. Not finished yet; check the builder and the hand-over date.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D0%9D%D0%B8%D1%81%D1%8D%D1%85%20Khan-Uul%20Ulaanbaatar"
+  },
+  {
+   "id": "10990424",
+   "source": "unegui.mn",
+   "dateFound": "2026-12-28",
+   "link": "https://www.unegui.mn/adv/10990424_nisekh-vertue-villa-khotkhond-41-23mkv-2-oroo-oron-suuts-khudaldana/",
+   "photo": "https://cdn1.unegui.mn/media/cache1/8d/fa/8dfad673d1d5ce27ef983cb38602f9ca.webp",
+   "district": "ku",
+   "area": "10-р хороо",
+   "price": 138000000,
+   "size": 41.23,
+   "rooms": 2,
+   "condition": "New (2026)",
+   "needsRenovation": false,
+   "verdict": "check",
+   "note": "Looks like the same home as another ad on this list. Low price per m² for a 2-room.",
+   "map": "https://www.google.com/maps/search/?api=1&query=10-%D1%80%20%D1%85%D0%BE%D1%80%D0%BE%D0%BE%20Khan-Uul%20Ulaanbaatar"
   }
  ]
 }
